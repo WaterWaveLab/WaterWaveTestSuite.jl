@@ -28,20 +28,18 @@ jobs:
       - uses: julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687 # v3.0.3
         with:
           version: ${{ matrix.julia }}
-      - name: Check out WaterWaveBase for the test environment
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: WaterWaveLab/WaterWaveBase.jl
-          path: siblings/WaterWaveBase
-          persist-credentials: false
+      - name: Add General and WaterWaveRegistry
+        shell: julia --startup-file=no {0}
+        run: |
+          using Pkg
+          Pkg.Registry.add("General")
+          Pkg.Registry.add(Pkg.RegistrySpec(
+              url="https://github.com/WaterWaveLab/WaterWaveRegistry.git"))
       - name: Run all tests
         shell: julia --startup-file=no --color=yes --project=test {0}
         run: |
           using Pkg
-          Pkg.develop([
-              Pkg.PackageSpec(path="."),
-              Pkg.PackageSpec(path="siblings/WaterWaveBase"),
-          ])
+          Pkg.develop(path=".")
           Pkg.instantiate()
           @assert Threads.nthreads() == 4
           include(joinpath(pwd(), "test", "runtests.jl"))
