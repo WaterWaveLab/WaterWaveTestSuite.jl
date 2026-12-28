@@ -1,0 +1,44 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+# Which refinements still measure order?
+
+Decide whether three fine runs support second order, then repeat them at higher precision. This ten-minute experiment uses only WaterWaveTestSuite.
+
+Run all five blocks in one Julia session. The reference is the unit-frequency mode from [the first tutorial](tutorial-phase.md). Time and mode amplitude are dimensionless. A failed script prediction raises `AssertionError`.
+
+## Predict a ratio
+
+The midpoint rule advances the phase by `2 atan(1/(2n))` per step. Evaluate the final rotation directly to isolate phase error from repeated multiplication. The leading error at unit time is `1/(12n²)`, so doubling the count should divide the error by four. See [trial-floor](@manual) for the derivation.
+
+[tut_floor-1](@example)
+
+## Locate the last useful count
+
+The default floor is `64eps(T)` for unit-scale observations. The check needs three consecutive initial errors above it. Inspect `data.floor` and `data.used`. See [slope](@manual) for the full rule.
+
+[tut_floor-2](@example)
+
+## Keep only the finest runs
+
+Predict the number of usable slopes for counts 64, 128 and 256. A verdict of `:unresolved` means that these observations cannot establish the order.
+
+[tut_floor-3](@example)
+
+[Both sets of mode errors nearly coincide. Only the first three Float32 measurements lie above the dotted floor.](@drawing:tut_floor)
+
+The [measured errors and floor](@data:tut_floor) use the same counts as the script.
+
+## Change the arithmetic
+
+Repeat the same comparison in double precision. Inspect both entries in `data.slopes`. A successful comparison bounds the smallest slope, with the threshold in `bound`.
+
+[tut_floor-4](@example)
+
+## Move the reference clock
+
+Shift only the last reference time by 0.001. An error that rises above the floor again must trigger `:fail` even when the early slopes are excellent.
+
+[tut_floor-5](@example)
+
+For a solver run, record the common final time in seconds, keep the spatial grid and coordinates fixed, and compare the same scaled fields. Estimate a floor independently for other scales. Check the absolute error too. A method can converge to the wrong equation.
+
+Next [test the operator behind the solver](tutorial-operators.md).

@@ -1,0 +1,38 @@
+[
+  {
+    "key": "standing",
+    "name": "A standing wave on deep water",
+    "equation": "\\begin{aligned} \\frac{\\mathrm{d}q}{\\mathrm{d}t} &= v \\\\ \\frac{\\mathrm{d}v}{\\mathrm{d}t} &= -q \\end{aligned}",
+    "symbols": [
+      ["q", "Elevation at an antinode, divided by the amplitude ``a``", "1"],
+      ["v", "Potential of the surface there, divided by ``a\\sqrt{g/k}``, and also its vertical velocity, divided by ``a\\sqrt{gk}``", "1"],
+      ["t", "Time, counted in units of ``1/\\sqrt{gk}``", "1"]
+    ],
+    "describes": "One low standing wave of wavenumber ``k``. The surface is ``\\eta = aq(t)\\cos(kx)``, and the water below moves with the potential ``a\\sqrt{g/k}\\,v(t)\\exp(kz)\\cos(kx)``.",
+    "assumes": "The wave is low, ``ka \\ll 1``, and the water is deep, ``kd \\gg 1``. Surface tension is left out and nothing damps the wave.",
+    "suits": "Use it for one low standing wave on deep water. It tests the timing and the energy of a solver. Over a flat bed the same two equations hold for every Fourier coefficient of a linear sea except the mean, each with its own unit of time ``1/\\omega(k)``, where ``\\omega(k)`` is its angular frequency.",
+    "conserves": "The energy ``(q^2 + v^2)/2``. Two waves of equal energy can still differ in phase.",
+    "solutions": "The wave released from ``q = 1`` with ``v = 0`` has ``q = \\cos(t)`` and ``v = -\\sin(t)``. For ``Z = q + iv`` every solution is ``Z(t) = Z(0)\\exp(-it)``.",
+    "source": "Both equations follow from the two conditions of linear theory at the surface. Poisson gave the first sound derivation for standing waves in 1818, see [Craik2004](@cite), pp. 6–7, Fig. 2.",
+    "use": "Call [`check_solution`](@ref) with the times, the solver and the exact wave `t -> [cis(-t)]`, in this order. The solver on the first page is `t -> [cis(-(1+2π)*t)]`.",
+    "covers": ["Mode", "Rest"]
+  },
+  {
+    "key": "transport",
+    "name": "Water carried around a channel",
+    "equation": "H_t + H_x = 0",
+    "symbols": [
+      ["H", "Total depth over the depth of the still water", "1"],
+      ["x", "Position, counted in cells", "1"],
+      ["t", "Time, counted in passages of one cell", "1"]
+    ],
+    "describes": "A profile of the depth that moves to the right by one cell in each unit of time, in a channel that closes on itself. Long low waves that run one way move like this at the speed ``\\sqrt{gd}``.",
+    "assumes": "Every part of the profile travels at the same speed. In water this needs waves much lower and much longer than the depth. The pulse of the example doubles the depth, so it tests a solver and not the sea.",
+    "suits": "Use it for long low waves that run one way and keep their form. It tests where a solver puts a wave and what it does with the volume. The answer after whole units of time is a shift of the values, so the allowed error can be zero.",
+    "conserves": "The volume ``\\sum_j H_j`` and every other sum ``\\sum_j f(H_j)``, because a shift only rearranges the terms.",
+    "solutions": "Every smooth initial profile ``H_0`` that repeats along the channel gives ``H(x,t) = H_0(x - t)``.",
+    "source": "The solution follows from the equation in two lines. The models of [WaterWaveBase](https://waterwavelab.org/docs/WaterWaveBase/models.html) say when real waves depart from it.",
+    "use": "Compute the exact depths at a whole number `t` of time units with `circshift(H, Int(t))` and compare them in [`check_solver`](@ref). A solver that calls `circshift` itself needs a reference computed in another way.",
+    "covers": ["Tank"]
+  }
+]

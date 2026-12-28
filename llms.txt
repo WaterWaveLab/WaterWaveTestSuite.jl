@@ -1,0 +1,24 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaterWaveTestSuite.jl
+
+> Test a wave solver against known motion, conservation laws, refinement studies, device parity, discrete adjoints, directional derivatives and Taylor jets. Each comparison reports a verdict, a measurement and a bound.
+
+Use Julia 1.10 or later with WaterWaveTestSuite in the active environment.
+
+```julia
+using WaterWaveTestSuite
+result = check_order([4, 8, 16], [1/16, 1/64, 1/256], 2)
+@assert passed(result)
+```
+
+In the Julia REPL, open `?check_order` for the observed order and the evidence needed to accept it. Open `?WaterWaveTestSuite` for an overview of all seventeen public names.
+
+## Documentation
+
+Start with [sampling and phase](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-phase.md), then [the rounding floor](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-floor.md) and [testing the adjoint and tangent](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-operators.md). Run each five-step tutorial in a fresh Julia session. The [agent guide](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveTestSuite.jl/main/docs/agent/SKILL.md) explains verdicts and failure modes.
+
+- [Getting started](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveTestSuite.jl/main/README.md): Run a rotating wave and browse all fifteen comparisons.
+- [Interface and tests](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveTestSuite.jl/main/AGENTS.md): Find the conventions and the test commands.
+- [Module](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveTestSuite.jl/main/src/WaterWaveTestSuite.jl): Read the module help and see the public names.
+- [Parity and operators](https://waterwavelab.org/docs/WaterWaveTestSuite/operators.md): Check thread or device parity, discrete adjoints, directional derivatives and Taylor jets.

@@ -1,0 +1,27 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# Changelog
+
+## 0.1.0
+
+- Follow three worked tutorials on sampling times, the rounding floor and testing an adjoint alongside a tangent.
+- Preserve exact mixed real errors in solution verdicts, widen integer pairings and reject vanished derivative perturbations.
+- Compare precision spacings at their active settings and evaluate refinement slopes without changing the default precision.
+- Compare numerical and exact fields at several times with `check_solution`.
+- Estimate temporal convergence from errors or successive solutions with `check_order`.
+- Test algebraic or exponential convergence under grid refinement with `check_resolution`.
+- Compare an invariant at two times or across a recorded trajectory and optionally against a known value with `check_conservation`.
+- Test a round trip and a double reversal with `check_reversal`.
+- Test whether advancing and a discrete finite-order transformation or a continuous Lie-group action commute with `check_symmetry`.
+- Compare any strictly increasing precision ladder against one high-precision solution with `check_precision`.
+- Verify exact replay and sensitivity to a change of seed with `check_repeatability`.
+- Check for nonfinite fields, shared storage and changes caused by diagnostics with `check_state`.
+- Check that a solver accepts the waves inside its range and refuses the others with `check_range`.
+- Compare results across threads, partitions, backends or host and device arrays with bulk transfer and optional element-type or bitwise checks with `check_parity`.
+- Verify discrete adjoint pairing and linear reciprocity with standard or weighted inner products using `check_adjoint`.
+- Check directional derivatives by second-order Taylor remainders or complex-step, centred and forward finite differences with `check_derivative`.
+- Verify higher-order Taylor jets along rays and truncated power series in remainder-order or exact-polynomial mode with `check_taylor`.
+- Find missing public help and examples and optionally run the examples with `check_help`.
+- Collect applicable comparisons and reasons for omissions in one report with `check_solver`, including custom `precision_types`.
+- Query the verdict of a comparison or solver report with `passed`.
+- Read about the two waves of the examples, the standing wave of a tank and the wave of an advection equation, on the page of models, each with its equation, exact solution and source.

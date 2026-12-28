@@ -1,0 +1,795 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 216.481199" role="img" aria-label="Left, forward and centred differences of the group speed lose digits to cancellation for small steps, whereas the complex step reaches double-precision rounding without cancellation. Right, Taylor remainders decay as h^(p+1) for exact jets of orders one to three, while a one-per-cent error in the first derivative drops the slope to one." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="derivative-figure_1">
+  <g id="derivative-patch_1">
+   <path d="M 0 216.481199  L 439.67952 216.481199  L 439.67952 -0  L 0 -0  L 0 216.481199  z " fill="none" />
+  </g>
+  <g id="derivative-axes_1">
+   <g id="derivative-patch_2">
+    <path d="M 44.367344 182.216902  L 216.70449 182.216902  L 216.70449 35.294227  L 44.367344 35.294227  L 44.367344 182.216902  z " fill="none" />
+   </g>
+   <g id="derivative-matplotlib.axis_1">
+    <g id="derivative-xtick_1">
+     <g id="derivative-line2d_1">
+      <defs>
+       <path id="derivative-m0a41bd01b7" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="74.582298" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_1">
+      
+      <g transform="translate(65.082298 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="derivative-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="derivative-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="derivative-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="derivative-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-33" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-xtick_2">
+     <g id="derivative-line2d_2">
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="108.154469" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_2">
+      
+      <g transform="translate(98.654469 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-xtick_3">
+     <g id="derivative-line2d_3">
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="141.72664" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_3">
+      
+      <g transform="translate(133.79414 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="derivative-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.85)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.85)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 31.015625) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-37" transform="translate(132.254099 31.015625) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-xtick_4">
+     <g id="derivative-line2d_4">
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="175.298812" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_4">
+      
+      <g transform="translate(167.366312 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="derivative-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-34" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-xtick_5">
+     <g id="derivative-line2d_5">
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="208.870983" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_5">
+      
+      <g transform="translate(200.938483 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.442188) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-text_6">
+     
+     <g transform="translate(115.888417 208.921199) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="derivative-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineOI-68" d="M 1120 461  L 1370 1523  C 1773 2048 2189 2426 2419 2426  C 2554 2426 2643 2387 2643 2189  C 2643 2099 2630 1978 2579 1760  L 2336 736  C 2285 531 2227 269 2227 147  C 2227 26 2298 -64 2490 -64  C 2797 -64 3085 154 3379 531  C 3360 589 3322 640 3232 640  C 3066 448 2880 320 2816 320  C 2765 320 2752 352 2752 429  C 2752 486 2784 627 2822 794  L 3066 1811  C 3117 2035 3149 2182 3149 2298  C 3149 2682 2976 2810 2726 2810  C 2394 2810 2054 2675 1472 1990  L 1862 3731  C 1952 4141 2022 4403 2022 4403  C 2022 4448 2003 4467 1946 4467  C 1773 4403 1312 4320 1050 4301  L 1030 4147  C 1030 4128 1037 4115 1062 4115  L 1261 4102  C 1344 4102 1395 4064 1395 3923  C 1395 3853 1376 3738 1350 3603  L 646 461  C 621 333 570 173 570 109  C 570 0 627 -64 832 -64  C 1075 -64 1069 218 1120 461  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#derivative-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-74" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(80.099976 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-70" transform="translate(124.799973 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(176.699966 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(201.699951 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineOI-68" transform="translate(226.699936 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="derivative-matplotlib.axis_2">
+    <g id="derivative-ytick_1">
+     <g id="derivative-line2d_6">
+      <defs>
+       <path id="derivative-m102592e8d9" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="44.367344" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_7">
+      
+      <g transform="translate(18.867344 185.532254) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.85)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.85)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 31.015625) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 31.015625) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-37" transform="translate(164.804089 31.015625) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_2">
+     <g id="derivative-line2d_7">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="44.367344" y="155.821979" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_8">
+      
+      <g transform="translate(18.867344 159.137331) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-34" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_3">
+     <g id="derivative-line2d_8">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="44.367344" y="129.427056" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_9">
+      
+      <g transform="translate(18.867344 132.742408) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.442188) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 30.442188) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(164.804089 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_4">
+     <g id="derivative-line2d_9">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="44.367344" y="103.032134" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_10">
+      
+      <g transform="translate(22.002344 106.347485) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="derivative-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-38" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_5">
+     <g id="derivative-line2d_10">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="44.367344" y="76.637211" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_11">
+      
+      <g transform="translate(22.002344 79.952562) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="derivative-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-35" transform="translate(132.254099 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_6">
+     <g id="derivative-line2d_11">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="44.367344" y="50.242288" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_12">
+      
+      <g transform="translate(22.002344 53.557639) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="derivative-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-32" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-text_13">
+     
+     <g transform="translate(12.368672 153.250955) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="derivative-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#derivative-LinLibertineO-45" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(55.699997 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(92.899994 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6f" transform="translate(130.099991 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(180.499985 0)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(217.699982 0)" />
+      <use xlink:href="#derivative-LinLibertineO-69" transform="translate(242.699966 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6e" transform="translate(269.799957 0)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(323.999954 0)" />
+      <use xlink:href="#derivative-LinLibertineO-67" transform="translate(348.999939 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(398.999924 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6f" transform="translate(436.199921 0)" />
+      <use xlink:href="#derivative-LinLibertineO-75" transform="translate(486.599915 0)" />
+      <use xlink:href="#derivative-LinLibertineO-70" transform="translate(539.699905 0)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(591.599899 0)" />
+      <use xlink:href="#derivative-LinLibertineO-73" transform="translate(616.599884 0)" />
+      <use xlink:href="#derivative-LinLibertineO-70" transform="translate(655.599869 0)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(707.499863 0)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(752.19986 0)" />
+      <use xlink:href="#derivative-LinLibertineO-64" transform="translate(796.899857 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="derivative-line2d_12">
+    <path d="M 208.870983 47.565986  L 203.275621 51.916014  L 197.680259 56.300522  L 192.084897 60.695139  L 186.489535 65.092867  L 180.894174 69.491571  L 175.298812 73.890583  L 169.70345 78.289694  L 164.108088 82.688847  L 158.512726 87.087955  L 152.917364 91.486191  L 147.322002 95.886549  L 141.72664 100.610391  L 136.131279 106.083121  L 130.535917 105.263017  L 124.940555 98.127259  L 119.345193 94.454217  L 113.749831 93.999862  L 108.154469 93.301045  L 102.559107 88.424356  L 96.963745 80.987449  L 91.368384 72.753907  L 85.773022 66.075749  L 80.17766 63.995988  L 74.582298 59.704233  L 68.986936 60.839741  L 63.391574 49.751056  L 57.796212 50.277593  L 52.20085 41.436737  " clip-path="url(#derivative-p065b0f76fe)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <defs>
+     <path id="derivative-mf34fce333e" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#derivative-p065b0f76fe)">
+     <use xlink:href="#derivative-mf34fce333e" x="208.870983" y="47.565986" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="197.680259" y="56.300522" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="186.489535" y="65.092867" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="175.298812" y="73.890583" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="164.108088" y="82.688847" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="152.917364" y="91.486191" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="141.72664" y="100.610391" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="130.535917" y="105.263017" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="119.345193" y="94.454217" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="108.154469" y="93.301045" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="96.963745" y="80.987449" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="85.773022" y="66.075749" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="74.582298" y="59.704233" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="63.391574" y="49.751056" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="52.20085" y="41.436737" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="derivative-line2d_13">
+    <path d="M 208.870983 63.043581  L 203.275621 71.821602  L 197.680259 80.617885  L 192.084897 89.41599  L 186.489535 98.214275  L 180.894174 107.012693  L 175.298812 115.811228  L 169.70345 124.552332  L 164.108088 132.734526  L 158.512726 131.182831  L 152.917364 125.345759  L 147.322002 120.207982  L 141.72664 113.901848  L 136.131279 112.848696  L 130.535917 105.263017  L 124.940555 98.127259  L 119.345193 101.08936  L 113.749831 93.999862  L 108.154469 93.301045  L 102.559107 88.424356  L 96.963745 82.173847  L 91.368384 77.747141  L 85.773022 70.674458  L 80.17766 67.92211  L 74.582298 59.704233  L 68.986936 58.570398  L 63.391574 52.310061  L 57.796212 50.277593  L 52.20085 44.522514  " clip-path="url(#derivative-p065b0f76fe)" fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+    <defs>
+     <path id="derivative-maf714b93d3" d="M -0 2.828427  L 2.828427 0  L 0 -2.828427  L -2.828427 -0  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#derivative-p065b0f76fe)">
+     <use xlink:href="#derivative-maf714b93d3" x="203.275621" y="71.821602" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="192.084897" y="89.41599" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="180.894174" y="107.012693" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="169.70345" y="124.552332" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="158.512726" y="131.182831" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="147.322002" y="120.207982" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="136.131279" y="112.848696" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="124.940555" y="98.127259" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="113.749831" y="93.999862" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="102.559107" y="88.424356" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="91.368384" y="77.747141" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="80.17766" y="67.92211" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="68.986936" y="58.570398" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="57.796212" y="50.277593" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="derivative-line2d_14">
+    <path d="M 208.870983 62.998591  L 203.275621 71.817103  L 197.680259 80.617435  L 192.084897 89.415945  L 186.489535 98.214273  L 180.894174 107.012582  L 175.298812 115.810892  L 169.70345 124.609197  L 164.108088 133.407555  L 158.512726 142.205524  L 152.917364 150.99684  L 147.322002 159.725924  L 141.72664 167.336483  L 136.131279 175.130772  L 130.535917 175.130772  L 124.940555 175.130772  L 119.345193 176.29241  L 113.749831 175.130772  L 108.154469 175.130772  L 102.559107 175.130772  L 96.963745 175.130772  L 91.368384 176.29241  L 85.773022 175.130772  L 80.17766 175.130772  L 74.582298 175.130772  L 68.986936 175.130772  L 63.391574 176.29241  L 57.796212 175.130772  L 52.20085 175.130772  " clip-path="url(#derivative-p065b0f76fe)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <defs>
+     <path id="derivative-m674a7addd1" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " />
+    </defs>
+    <g clip-path="url(#derivative-p065b0f76fe)">
+     <use xlink:href="#derivative-m674a7addd1" x="208.870983" y="62.998591" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="197.680259" y="80.617435" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="186.489535" y="98.214273" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="175.298812" y="115.810892" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="164.108088" y="133.407555" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="152.917364" y="150.99684" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="141.72664" y="167.336483" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="130.535917" y="175.130772" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="119.345193" y="176.29241" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="108.154469" y="175.130772" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="96.963745" y="175.130772" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="85.773022" y="175.130772" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="74.582298" y="175.130772" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="63.391574" y="176.29241" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="52.20085" y="175.130772" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="derivative-patch_3">
+    <path d="M 44.367344 182.216902  L 44.367344 35.294227  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="derivative-patch_4">
+    <path d="M 44.367344 182.216902  L 216.70449 182.216902  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="derivative-legend_1">
+    <g id="derivative-line2d_15">
+     <path d="M 52.990682 12.277812  L 64.390682 12.277812  L 75.790682 12.277812  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#derivative-mf34fce333e" x="64.390682" y="12.277812" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="derivative-text_14">
+     
+     <g transform="translate(81.490682 15.602812) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="derivative-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#derivative-LinLibertineO-46" />
+      <use xlink:href="#derivative-LinLibertineO-6f" transform="translate(48.499985 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(98.899979 0)" />
+      <use xlink:href="#derivative-LinLibertineO-77" transform="translate(136.099976 0)" />
+      <use xlink:href="#derivative-LinLibertineO-61" transform="translate(210.799957 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(256.499954 0)" />
+      <use xlink:href="#derivative-LinLibertineO-64" transform="translate(293.699951 0)" />
+     </g>
+    </g>
+    <g id="derivative-line2d_16">
+     <path d="M 52.990682 24.476406  L 64.390682 24.476406  L 75.790682 24.476406  " fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#derivative-maf714b93d3" x="64.390682" y="24.476406" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="derivative-text_15">
+     
+     <g transform="translate(81.490682 27.801406) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="derivative-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#derivative-LinLibertineO-43" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(64.599991 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6e" transform="translate(109.299988 0)" />
+      <use xlink:href="#derivative-LinLibertineO-74" transform="translate(163.499985 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(195.099976 0)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(232.299973 0)" />
+      <use xlink:href="#derivative-LinLibertineO-64" transform="translate(276.999969 0)" />
+     </g>
+    </g>
+    <g id="derivative-line2d_17">
+     <path d="M 126.55037 12.277812  L 137.95037 12.277812  L 149.35037 12.277812  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#derivative-m674a7addd1" x="137.95037" y="12.277812" fill="#ffffff" stroke="#17365d" />
+     </g>
+    </g>
+    <g id="derivative-text_16">
+     
+     <g transform="translate(155.05037 15.602812) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="derivative-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#derivative-LinLibertineO-43" />
+      <use xlink:href="#derivative-LinLibertineO-6f" transform="translate(64.599991 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6d" transform="translate(114.999985 0)" />
+      <use xlink:href="#derivative-LinLibertineO-70" transform="translate(193.999969 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6c" transform="translate(245.899963 0)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(272.299957 0)" />
+      <use xlink:href="#derivative-LinLibertineO-78" transform="translate(316.999954 0)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(365.999939 0)" />
+      <use xlink:href="#derivative-LinLibertineO-73" transform="translate(390.999924 0)" />
+      <use xlink:href="#derivative-LinLibertineO-74" transform="translate(429.999908 0)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(461.599899 0)" />
+      <use xlink:href="#derivative-LinLibertineO-70" transform="translate(506.299896 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="derivative-axes_2">
+   <g id="derivative-patch_5">
+    <path d="M 262.302374 182.216902  L 434.63952 182.216902  L 434.63952 35.294227  L 262.302374 35.294227  L 262.302374 182.216902  z " fill="none" />
+   </g>
+   <g id="derivative-matplotlib.axis_3">
+    <g id="derivative-xtick_6">
+     <g id="derivative-line2d_18">
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="278.72005" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_17">
+      
+      <g transform="translate(270.78755 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-34" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-xtick_7">
+     <g id="derivative-line2d_19">
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="318.754428" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_18">
+      
+      <g transform="translate(310.821928 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-33" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-xtick_8">
+     <g id="derivative-line2d_20">
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="358.788806" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_19">
+      
+      <g transform="translate(350.856306 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-32" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-xtick_9">
+     <g id="derivative-line2d_21">
+      <g>
+       <use xlink:href="#derivative-m0a41bd01b7" x="398.823184" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_20">
+      
+      <g transform="translate(390.890684 195.347606) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.442188) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-text_21">
+     
+     <g transform="translate(333.823447 208.921199) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#derivative-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-74" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(80.099976 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-70" transform="translate(124.799973 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(176.699966 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(201.699951 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineOI-68" transform="translate(226.699936 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="derivative-matplotlib.axis_4">
+    <g id="derivative-ytick_7">
+     <g id="derivative-line2d_22">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="262.302374" y="182.216902" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_22">
+      
+      <g transform="translate(236.802374 185.532254) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.85)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.85)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 31.015625) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 31.015625) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-37" transform="translate(164.804089 31.015625) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_8">
+     <g id="derivative-line2d_23">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="262.302374" y="155.821979" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_23">
+      
+      <g transform="translate(236.802374 159.137331) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-34" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_9">
+     <g id="derivative-line2d_24">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="262.302374" y="129.427056" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_24">
+      
+      <g transform="translate(236.802374 132.742408) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.442188) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(132.254099 30.442188) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(164.804089 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_10">
+     <g id="derivative-line2d_25">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="262.302374" y="103.032134" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_25">
+      
+      <g transform="translate(239.937374 106.347485) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-38" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_11">
+     <g id="derivative-line2d_26">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="262.302374" y="76.637211" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_26">
+      
+      <g transform="translate(239.937374 79.952562) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-35" transform="translate(132.254099 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-ytick_12">
+     <g id="derivative-line2d_27">
+      <g>
+       <use xlink:href="#derivative-m102592e8d9" x="262.302374" y="50.242288" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="derivative-text_27">
+      
+      <g transform="translate(239.937374 53.557639) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#derivative-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#derivative-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#derivative-LinLibertineO-32" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="derivative-text_28">
+     
+     <g transform="translate(230.344718 146.362791) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="derivative-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#derivative-LinLibertineO-54" />
+      <use xlink:href="#derivative-LinLibertineO-61" transform="translate(59.699997 0)" />
+      <use xlink:href="#derivative-LinLibertineO-79" transform="translate(105.399994 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6c" transform="translate(156.899979 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6f" transform="translate(183.299973 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(233.699966 0)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(270.899963 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(295.899948 0)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(333.099945 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6d" transform="translate(377.799942 0)" />
+      <use xlink:href="#derivative-LinLibertineO-61" transform="translate(456.799927 0)" />
+      <use xlink:href="#derivative-LinLibertineO-69" transform="translate(502.499924 0)" />
+      <use xlink:href="#derivative-LinLibertineO-6e" transform="translate(529.599915 0)" />
+      <use xlink:href="#derivative-LinLibertineO-64" transform="translate(583.799911 0)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(634.399902 0)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(679.099899 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="derivative-line2d_28">
+    <path d="M 426.806013 44.142673  L 414.754465 48.986075  L 402.702916 53.764166  L 390.651367 58.294197  L 378.599819 62.439557  L 366.54827 66.146145  L 354.496721 69.461758  L 342.445173 72.494122  L 330.393624 75.350296  L 318.342075 78.107106  L 306.290527 80.810974  L 294.238978 83.487492  L 282.187429 86.150107  L 270.135881 88.805711  " clip-path="url(#derivative-pe550c56906)" fill="none" stroke-dasharray="6.75,2.025,2.025,2.025" stroke-dashoffset="0" stroke="#b66a19" stroke-width="1.35" />
+    <defs>
+     <path id="derivative-mcbb07cc596" d="M 0 -2  L -2 2  L 2 2  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#derivative-pe550c56906)">
+     <use xlink:href="#derivative-mcbb07cc596" x="426.806013" y="44.142673" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mcbb07cc596" x="402.702916" y="53.764166" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mcbb07cc596" x="378.599819" y="62.439557" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mcbb07cc596" x="354.496721" y="69.461758" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mcbb07cc596" x="330.393624" y="75.350296" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mcbb07cc596" x="306.290527" y="80.810974" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mcbb07cc596" x="282.187429" y="86.150107" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="derivative-line2d_29">
+    <path d="M 426.806013 44.414184  L 414.754465 49.482457  L 402.702916 54.677956  L 390.651367 59.928662  L 378.599819 65.203842  L 366.54827 70.490328  L 354.496721 75.782213  L 342.445173 81.076733  L 330.393624 86.372553  L 318.342075 91.669019  L 306.290527 96.965807  L 294.238978 102.262756  L 282.187429 107.559784  L 270.135881 112.856854  " clip-path="url(#derivative-pe550c56906)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <g clip-path="url(#derivative-pe550c56906)">
+     <use xlink:href="#derivative-m674a7addd1" x="426.806013" y="44.414184" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="402.702916" y="54.677956" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="378.599819" y="65.203842" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="354.496721" y="75.782213" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="330.393624" y="86.372553" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="306.290527" y="96.965807" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#derivative-m674a7addd1" x="282.187429" y="107.559784" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="derivative-line2d_30">
+    <path d="M 426.806013 52.64129  L 414.754465 60.835465  L 402.702916 68.98434  L 390.651367 77.057999  L 378.599819 85.075377  L 366.54827 93.058993  L 354.496721 101.024178  L 342.445173 108.979742  L 330.393624 116.930391  L 318.342075 124.878566  L 306.290527 132.825378  L 294.238978 140.771455  L 282.187429 148.718771  L 270.135881 156.624974  " clip-path="url(#derivative-pe550c56906)" fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+    <g clip-path="url(#derivative-pe550c56906)">
+     <use xlink:href="#derivative-maf714b93d3" x="426.806013" y="52.64129" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="402.702916" y="68.98434" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="378.599819" y="85.075377" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="354.496721" y="101.024178" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="330.393624" y="116.930391" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="306.290527" y="132.825378" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-maf714b93d3" x="282.187429" y="148.718771" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="derivative-line2d_31">
+    <path d="M 426.806013 59.330928  L 414.754465 68.997549  L 402.702916 79.148408  L 390.651367 89.526923  L 378.599819 100.014922  L 366.54827 110.556457  L 354.496721 121.124443  L 342.445173 131.705537  L 330.393624 142.292369  L 318.342075 152.890278  L 306.290527 163.218245  L 294.238978 173.019062  L 270.135881 173.019062  " clip-path="url(#derivative-pe550c56906)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <g clip-path="url(#derivative-pe550c56906)">
+     <use xlink:href="#derivative-mf34fce333e" x="426.806013" y="59.330928" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="402.702916" y="79.148408" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="378.599819" y="100.014922" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="354.496721" y="121.124443" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="330.393624" y="142.292369" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="306.290527" y="163.218245" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#derivative-mf34fce333e" x="270.135881" y="173.019062" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="derivative-patch_6">
+    <path d="M 262.302374 182.216902  L 262.302374 35.294227  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="derivative-patch_7">
+    <path d="M 262.302374 182.216902  L 434.63952 182.216902  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="derivative-legend_2">
+    <g id="derivative-line2d_32">
+     <path d="M 270.523447 12.165  L 281.923447 12.165  L 293.323447 12.165  " fill="none" stroke-dasharray="6.75,2.025,2.025,2.025" stroke-dashoffset="0" stroke="#b66a19" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#derivative-mcbb07cc596" x="281.923447" y="12.165" fill="#ffffff" stroke="#b66a19" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="derivative-text_29">
+     
+     <g transform="translate(299.023447 15.49) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="derivative-LinLibertineOI-70" d="M 1702 2586  C 1722 2694 1786 2893 1786 2970  C 1786 3078 1722 3142 1517 3142  C 1274 3142 1274 2861 1222 2618  L 1139 2240  C 819 2010 582 1818 403 1594  C 422 1498 486 1459 602 1459  C 742 1645 883 1760 1062 1907  L 403 -1030  C 365 -1210 269 -1286 64 -1318  L -58 -1338  C -90 -1344 -122 -1350 -122 -1389  L -122 -1510  L -109 -1523  C -109 -1523 326 -1491 557 -1491  C 806 -1491 1242 -1504 1242 -1504  L 1254 -1491  L 1254 -1363  C 1254 -1331 1242 -1318 1216 -1312  L 1094 -1293  C 998 -1280 832 -1248 883 -1030  L 1165 147  C 1261 45 1440 -64 1632 -64  C 2086 -64 2458 186 2739 531  C 3085 954 3258 1389 3258 1850  C 3258 2387 3078 2810 2438 2810  C 2112 2810 1875 2688 1702 2586  z M 2733 1747  C 2733 1434 2605 992 2362 614  C 2189 352 1939 160 1696 160  C 1530 160 1357 243 1222 429  L 1645 2298  C 1805 2400 1990 2515 2234 2515  C 2669 2515 2733 2061 2733 1747  z " transform="scale(0.015625)" />
+       <path id="derivative-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#derivative-LinLibertineO-46" transform="translate(0 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-61" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-75" transform="translate(94.199982 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-6c" transform="translate(147.299973 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-74" transform="translate(173.699966 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-79" transform="translate(205.299957 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(256.799942 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineOI-70" transform="translate(281.799927 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-3d" transform="translate(346.359918 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-31" transform="translate(417.019901 0.203125)" />
+     </g>
+    </g>
+    <g id="derivative-line2d_33">
+     <path d="M 270.523447 24.42  L 281.923447 24.42  L 293.323447 24.42  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#derivative-m674a7addd1" x="281.923447" y="24.42" fill="#ffffff" stroke="#17365d" />
+     </g>
+    </g>
+    <g id="derivative-text_30">
+     
+     <g transform="translate(299.023447 27.745) scale(0.095 -0.095)" fill="#1c1c1c">
+      <defs>
+       <path id="derivative-LinLibertineO-4f" d="M 2118 3981  C 2963 3981 3648 3277 3648 1984  C 3648 838 3098 166 2368 166  C 1587 166 851 864 851 2093  C 851 3437 1485 3981 2118 3981  z M 4262 2106  C 4262 3430 3347 4211 2202 4211  C 960 4211 237 3219 237 1984  C 237 723 1152 -64 2240 -64  C 2944 -64 3514 237 3866 742  C 4122 1101 4262 1568 4262 2106  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#derivative-LinLibertineO-4f" transform="translate(0 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(70.199982 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-64" transform="translate(107.399979 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(157.999969 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(202.699966 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(239.899963 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineOI-70" transform="translate(264.899948 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-3d" transform="translate(329.45994 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-31" transform="translate(400.119922 0.203125)" />
+     </g>
+    </g>
+    <g id="derivative-line2d_34">
+     <path d="M 355.453447 12.165  L 366.853447 12.165  L 378.253447 12.165  " fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#derivative-maf714b93d3" x="366.853447" y="12.165" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="derivative-text_31">
+     
+     <g transform="translate(383.953447 15.49) scale(0.095 -0.095)" fill="#1c1c1c">
+      <use xlink:href="#derivative-LinLibertineO-4f" transform="translate(0 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(70.199982 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-64" transform="translate(107.399979 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(157.999969 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(202.699966 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(239.899963 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineOI-70" transform="translate(264.899948 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-3d" transform="translate(329.45994 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-32" transform="translate(400.119922 0.203125)" />
+     </g>
+    </g>
+    <g id="derivative-line2d_35">
+     <path d="M 355.453447 24.42  L 366.853447 24.42  L 378.253447 24.42  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#derivative-mf34fce333e" x="366.853447" y="24.42" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="derivative-text_32">
+     
+     <g transform="translate(383.953447 27.745) scale(0.095 -0.095)" fill="#1c1c1c">
+      <use xlink:href="#derivative-LinLibertineO-4f" transform="translate(0 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(70.199982 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-64" transform="translate(107.399979 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-65" transform="translate(157.999969 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-72" transform="translate(202.699966 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-20" transform="translate(239.899963 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineOI-70" transform="translate(264.899948 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-3d" transform="translate(329.45994 0.203125)" />
+      <use xlink:href="#derivative-LinLibertineO-33" transform="translate(400.119922 0.203125)" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="derivative-p065b0f76fe">
+   <rect x="44.367344" y="35.294227" width="172.337146" height="146.922676" />
+  </clipPath>
+  <clipPath id="derivative-pe550c56906">
+   <rect x="262.302374" y="35.294227" width="172.337146" height="146.922676" />
+  </clipPath>
+ </defs>
+</svg>
