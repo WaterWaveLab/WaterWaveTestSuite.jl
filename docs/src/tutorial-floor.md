@@ -11,11 +11,15 @@ The implicit midpoint rule conserves quadratic invariants exactly (see [Hairer20
 
 [tut_floor-1](@example)
 
+[Each marker gives the numerical value minus the exact value at one of sixteen steps. A phase lag leaves both components too large at unit time.](@drawing:midpoint_components)
+
 ## Locate the last useful count
 
 The default floor is `64eps(T)` for unit-scale observations, keeping observed order estimates well above finite-precision rounding (see [Higham2002](@cite), pp. 37–41, and [Roy2005a](@cite), p. 136). The check needs three consecutive initial errors above it. Inspect `data.floor` and `data.used`. See [slope](@manual) for the full rule.
 
 [tut_floor-2](@example)
+
+[Each curve follows one single precision run. The final circle enters the shaded band when the error falls below the floor. The vertical scale is linear near zero and nearly logarithmic at large ratios.](@animation:midpoint_floor)
 
 ## Keep only the finest runs
 
@@ -23,7 +27,7 @@ Predict the number of usable slopes for counts 64, 128 and 256. A verdict of `:u
 
 [tut_floor-3](@example)
 
-[Both sets of mode errors nearly coincide. Only the first three Float32 measurements lie above the dotted floor.](@drawing:tut_floor)
+[The two precisions give nearly the same errors. Only the first three Float32 points clear the dotted floor and count towards the measured order.](@drawing:tut_floor)
 
 The [measured errors and floor](@data:tut_floor) use the same counts as the script.
 

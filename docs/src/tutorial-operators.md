@@ -11,6 +11,8 @@ Use dimensionless total depth and velocity, in that order. The smooth one-dimens
 
 [tut_operators-1](@example)
 
+[Each bar gives one component of the flux derivative. Both reach seven. The pairing doubles the first component and subtracts the second, also giving seven.](@drawing:flux_parts)
+
 ## Use the forward action twice
 
 Replace the transpose with the original action. Predict the new right pairing of two and check the difference. See [adjoint](@manual) for weighted grids.
@@ -19,7 +21,7 @@ Replace the transpose with the original action. Predict the new right pairing of
 
 ## Let both actions share a mistake
 
-Replace both by the same diagonal matrix. Their pairing agrees, yet the derivative of the flux exposes the missing coupling, as in the tangent and adjoint verification workflow of [Farrell2013](@cite), p. C383. The complex step works here without subtractive cancellation because the flux is a polynomial with real coefficients, following [Lyness1967](@cite), pp. 202–203, and [Squire1998](@cite), pp. 110–111. See [derivative](@manual).
+Replace both by the same diagonal matrix. Their pairing agrees, yet the derivative of the flux exposes the missing coupling, as in the tangent and adjoint tests of [Farrell2013](@cite), p. C383. The complex step works here without subtractive cancellation because the flux is a polynomial with real coefficients, following [Lyness1967](@cite), pp. 202–203, and [Squire1998](@cite), pp. 110–111. See [derivative](@manual).
 
 [tut_operators-3](@example)
 
@@ -32,6 +34,8 @@ The [two measured discrepancies](@data:tut_operators) follow the three cases fro
 Verify the tangent against the nonlinear map and the transpose against that tangent. Inspect `data.estimate` when the derivative check fails.
 
 [tut_operators-4](@example)
+
+[The trial matrix moves a fraction s of the way from the diagonal model to the full tangent. Its transpose passes every pairing here. The dotted gap between the tips closes only at full recovery.](@animation:flux_recovery)
 
 ## Recover a unit lost to rounding
 

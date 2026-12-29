@@ -7,15 +7,19 @@ Run the five blocks in order in one Julia session. Each comparison returns a row
 
 ## Predict the energy
 
-Represent the linear deep-water standing wave of [Craik2004](@cite), pp. 6–7, and [Dean1991](@cite), pp. 86–87, by its elevation and scaled vertical velocity as the real and imaginary parts of one number. Both paths have unit modulus, so their energy divided by its initial value stays one. See [sampling](@manual) for the model.
+Represent the linear deep-water standing wave of [Craik2004](@cite), pp. 6–7, and [Dean1991](@cite), pp. 86–87, by its elevation and scaled vertical velocity as the real and imaginary parts of the complex mode `cis(-t) = cos(t) − i sin(t)`. Both paths have unit modulus, so their energy divided by its initial value stays one. See [sampling](@manual) for the model.
 
 [tut_phase-1](@example)
+
+[The diamonds mark the three saved elevations at the antinode. The trial wave makes a complete extra oscillation between successive measurements.](@drawing:mode_samples)
 
 ## Test the saved fields
 
 The trial wave completes one extra turn per time unit, an instance of temporal aliasing on a uniform sampling grid (compare periodic grid aliasing in [Trefethen2000](@cite), pp. 17–19). Predict where the two waves will meet before reading the verdict. The sampling identity is in [alias](@manual).
 
 [tut_phase-2](@example)
+
+[The radius measures amplitude and the dotted chord measures error. Halfway to the next sample the states are a diameter apart, although both retain unit energy.](@animation:phase_turn)
 
 ## Add a measurement halfway
 

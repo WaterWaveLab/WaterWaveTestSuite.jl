@@ -6,11 +6,12 @@ export JULIA_LOAD_PATH := @:@stdlib
 export OMP_NUM_THREADS = 1
 export OPENBLAS_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
+export MKL_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
 PAGES = index tutorial-phase tutorial-floor tutorial-operators motion refine practice operators reports models problems reference
 
 .NOTPARALLEL:
-.PHONY: docs check measure tutorials
+.PHONY: docs check measure tutorials figures
 docs check:
 	$(JULIA) --startup-file=no -O0 --project="$(TOOL)" "$(TOOL)/build.jl" $@ $(PAGES)
 
@@ -21,4 +22,8 @@ tutorials:
 
 measure:
 	$(JULIA) --startup-file=no --project=. docs/measure.jl
+	$(MAKE) figures
+
+figures:
 	$(PYTHON) -B docs/plots/draw.py
+	$(JULIA) --startup-file=no --project=. docs/plots/tutorials.jl "$(PYTHON)"

@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.1.2
+
+- Add three new static SVG illustrations (`mode_samples`, `midpoint_components`, and `flux_parts`) and three synchronized animations (`phase_turn`, `midpoint_floor`, and `flux_recovery`) as looping GIFs for the online documentation paired with static multi-panel key-frame SVG montages in the Typst manual across all three tutorials (`tutorial-phase`, `tutorial-floor`, and `tutorial-operators`).
+
 ## 0.1.1
 
 - Add verified primary bibliographic citations across all public Julia docstrings (`src/**/*.jl`), online pages, tutorials, model catalogue entries, and the 48-page PDF manual (`refs.bib` expanded from 8 to 31 verified works), linked directly to the permanent sidebar Bibliography.

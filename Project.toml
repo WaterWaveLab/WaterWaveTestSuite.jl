@@ -3,7 +3,7 @@
 name = "WaterWaveTestSuite"
 uuid = "a9ddfc89-8379-4b0a-b837-3f8d1184d7ea"
 authors = ["Dr. Denys Dutykh"]
-version = "0.1.1"
+version = "0.1.2"
 
 [deps]
 Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"

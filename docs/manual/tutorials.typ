@@ -3,19 +3,23 @@
 #pagebreak(weak:true)
 = Three decisions before trusting a run <tutorials>
 
-Start with the output times, then vary the step and finally inspect the operator inside the solver. Each experiment needs only WaterWaveTestSuite. Run its five blocks in order in one fresh Julia session. An assertion stops the script with an `AssertionError` if the observation contradicts the prediction. The deliberate failures are part of the experiment.
+Start with the output times, then vary the step and finally inspect the operator inside the solver. Each experiment needs only WaterWaveTestSuite. Run its five blocks in order in one fresh Julia session. An assertion stops the script with an `AssertionError` if the observation contradicts the prediction. A predicted `:fail` verdict lets the script continue.
 
 == When should I sample the wave? <trial-phase>
 
-*Predict the energy.* Take five minutes to choose an extra output time. Use the dimensionless deep-water standing mode of @sampling (following Poisson in 1818, see #cite(<Craik2004>,form:"prose",supplement:[pp. 6–7]) and #cite(<Dean1991>,form:"prose",supplement:[pp. 86–87])). Its real and imaginary parts give elevation and scaled upward velocity. The energy divided by the initial energy is the squared modulus. Any rotation keeps it at one.
+*Predict the energy.* Take five minutes to choose an extra output time. Use the dimensionless deep-water standing mode of @sampling (following Poisson in 1818, see #cite(<Craik2004>,form:"prose",supplement:[pp. 6–7]) and #cite(<Dean1991>,form:"prose",supplement:[pp. 86–87])). The complex mode `cis(-t)` equals $cos t - i sin t$. Its real and imaginary parts give elevation and scaled upward velocity. The energy divided by the initial energy is the squared modulus. Any rotation keeps it at one.
 
 #example("tut_phase-1")
+
+#drawing("mode_samples", placement:none, width:98%, caption:[The diamonds mark the three saved elevations at the antinode. The trial wave makes a complete extra oscillation between successive measurements.]) <fig-mode_samples>
 
 *Test the saved fields.* The trial phase advances by one extra turn per unit time, illustrating temporal aliasing on a uniform sampling schedule (compare periodic grid aliasing in #cite(<Trefethen2000>,form:"prose",supplement:[pp. 17–19])). By @alias the error for $m$ extra turns is
 $ E_m (t) = abs(e^(-i t) (e^(-2 π i m t) - 1)) = 2 abs(sin(π m t)). $
 At every integer time this vanishes for every integer $m$.
 
 #example("tut_phase-2")
+
+#animation("phase_turn", placement:none, width:98%, caption:[The radius measures amplitude and the dotted chord measures error. Halfway to the next sample the states are a diameter apart, although both retain unit energy. (Animated on the online tutorial page.)]) <fig-phase_turn>
 
 *Add a measurement halfway.* For $m=1$ the sine has unit magnitude at half time. The error of two is as large as the separation between two points of the unit circle can be. Find the time by matching the largest error to the corresponding observation.
 
@@ -36,7 +40,7 @@ For gauge data, record the time origin in seconds, elevation in metres and upwar
 #pagebreak()
 == Which refinements still measure order? <trial-floor>
 
-*Predict a ratio.* Spend ten minutes choosing three counts. Evolve the same mode for unit time in $n$ steps. The implicit midpoint rule conserves quadratic invariants exactly (see #cite(<Hairer2002>,form:"prose",supplement:[p. 101])) and evaluates the velocity at the average of the two states. For $h=1/n$ it gives
+*Predict a ratio.* Choose three consecutive counts from the five below. Write $Z_j$ for the mode after step $j$ of $n$ steps over unit time. The implicit midpoint rule conserves quadratic invariants exactly (see #cite(<Hairer2002>,form:"prose",supplement:[p. 101])) and evaluates the velocity at the average of the two states. For $h=1/n$ it gives
 $ Z_(j+1) - Z_j = -i h (Z_j + Z_(j+1))/2, quad
   Z_(j+1)/Z_j = (1 - i h/2)/(1 + i h/2). $
 The numerator and denominator are conjugates. Their arguments differ by $-2 arctan(h/2)$. The expansion $arctan x = x - x^3/3 + O(x^5)$ follows by integrating $1/(1+x^2) = 1-x^2+O(x^4)$ from zero. The final phase therefore lags by
@@ -45,15 +49,19 @@ By the chord formula of @alias the error is $2 abs(sin(δ/2)) = 1/(12 n^2) + O(n
 
 #example("tut_floor-1")
 
+#drawing("midpoint_components", placement:none, width:98%, caption:[Each marker gives the numerical value minus the exact value at one of sixteen steps. A phase lag leaves both components too large at unit time.]) <fig-midpoint_components>
+
 *Locate the last useful count.* The default floor of @slope in single precision is $64 dot 2^(-23)$, about $7.63 times 10^(-6)$, separating truncation decay from finite-precision rounding (see #cite(<Higham2002>,form:"prose",supplement:[pp. 37–41]) and #cite(<Roy2005a>,form:"prose",supplement:[p. 136])). The leading term crosses it near $n = 105$. Test the counts on either side.
 
 #example("tut_floor-2")
+
+#animation("midpoint_floor", placement:none, width:98%, caption:[Each curve follows one single precision run. The final circle enters the shaded band when the error falls below the floor. The vertical scale is linear near zero and nearly logarithmic at large ratios. (Animated on the online tutorial page.)]) <fig-midpoint_floor>
 
 *Keep only the finest runs.* The last three counts leave just one resolved error. One point yields no slope. The verdict says how much evidence remains.
 
 #example("tut_floor-3")
 
-#drawing("tut_floor",width:95%,placement:none,caption:[Both sets of mode errors nearly coincide. Only the first three Float32 measurements lie above the dotted floor.]) <fig-tut_floor>
+#drawing("tut_floor",width:95%,placement:none,caption:[The two precisions give nearly the same errors. Only the first three Float32 points clear the dotted floor and count towards the measured order.]) <fig-tut_floor>
 
 *Change the arithmetic.* In double precision the floor falls below all three errors. Demand two slopes near two on the very same counts.
 
@@ -75,6 +83,8 @@ For $v=(1,2)$ and $w=(2,-1)$ we have $J v=(7,7)$ and $J^T w=(5,1)$. Both Euclide
 
 #example("tut_operators-1")
 
+#drawing("flux_parts", placement:none, width:98%, caption:[Each bar gives one component of the flux derivative. Both reach seven. The pairing doubles the first component and subtracts the second, also giving seven.]) <fig-flux_parts>
+
 *Use the forward action twice.* In place of the transpose, use $J w=(4,-1)$. Pairing with $v$ gives two, leaving a gap of five.
 
 #example("tut_operators-2")
@@ -88,6 +98,8 @@ For $v=(1,2)$ and $w=(2,-1)$ we have $J v=(7,7)$ and $J^T w=(5,1)$. Both Euclide
 *Restore the couplings.* Test the complete tangent against the nonlinear flux and its transpose against that tangent. Use both results.
 
 #example("tut_operators-4")
+
+#animation("flux_recovery", placement:none, width:98%, caption:[The trial matrix moves a fraction s of the way from the diagonal model to the full tangent. Its transpose passes every pairing here. The dotted gap between the tips closes only at full recovery. (Animated on the online tutorial page.)]) <fig-flux_recovery>
 
 *Recover a unit lost to rounding.* The adjacent double precision numbers starting at $q=2^53$ are $q$ and $q+2$. Their midpoint $q+1$ rounds to $q$ under IEEE 754 round-to-nearest ties-to-even arithmetic (see #cite(<Goldberg1991>,form:"prose",supplement:[pp. 16–18]) and #cite(<Higham2002>,form:"prose",supplement:[p. 41])). Two pairings of $q+1$ and $q$ therefore cancel completely on subtraction. At least 54 significant binary digits suffice to retain the unit here. Widen both arguments before the products and the sum.
 
