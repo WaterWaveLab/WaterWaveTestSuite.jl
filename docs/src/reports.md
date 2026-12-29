@@ -11,7 +11,7 @@ The report starts afresh for each duration in `evolve!(state, problem, duration)
 
 [report](@example)
 
-The same solver passes when integer times hide its error. See [report](@manual).
+The same solver passes when integer times hide its error. For the hierarchy of quantitative code-verification tests, see [Roache1997](@cite), pp. 124–125, [Roy2005a](@cite), pp. 134–136, [Oberkampf2010](@cite), pp. 170–171, and [report](@manual).
 
 ## Require the missing evidence
 
@@ -19,7 +19,7 @@ The report checks invariants at the start and the last time only. Test intermedi
 
 The report is a vector of comparisons with a dictionary `report.unchecked`, which says why a check is missing. Its names are `conservation`, `reversal`, `precision`, `order`, `resolution`, `symmetry`, `repeatability` and `help`.
 
-An empty named tuple `(;)` suffices when there are no invariants. Otherwise supply independent targets in `known`. Every named quantity gets a row. Declaring conservation of energy or momentum makes the corresponding value compulsory. Use `volume` for integrated total depth and `excess_volume` for integrated elevation. Reversal and higher precision are checked when declared, both for the last time; pass `precision_types` to customize the precision ladder (for example to include `Double64`).
+An empty named tuple `(;)` suffices when there are no invariants. Otherwise supply independent targets in `known`. Every named quantity gets a row. Declaring conservation of energy or momentum makes the corresponding value compulsory. Use `volume` for integrated total depth and `excess_volume` for integrated elevation. Reversal and higher precision are checked when declared, both for the last time; pass `precision_types` to customize the precision ladder (for example to include `Double64`, see [Bailey2005](@cite), pp. 54–56).
 
 [gate](@example)
 
@@ -27,7 +27,7 @@ A report passes only with a solution row and all returned rows passing. A missin
 
 ## A passing transport experiment
 
-The four unit cells have total depths `H = [2, 1, 1, 1]` and still-water depth `d = 1`. Compare the pulse location with an independently indexed reference and require the translation check.
+The four unit cells have total depths `H = [2, 1, 1, 1]` and still-water depth `d = 1`, discretising the periodic linear transport equation of [Whitham1974](@cite), p. 6, and [LeVeque2002](@cite), pp. 17–18. Compare the pulse location with an independently indexed reference and require the translation check.
 
 [accept](@example)
 

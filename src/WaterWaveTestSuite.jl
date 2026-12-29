@@ -3,6 +3,10 @@
 """
 Compare numerical waves with known motion, invariants, refinement laws,
 device or thread parity, discrete adjoints, directional derivatives and Taylor jets.
+The verification checks follow standard quantitative code-verification and
+floating-point principles, see [Roache (1997)](@cite:Roache1997),
+[Higham (2002)](@cite:Higham2002) and
+[Oberkampf and Roy (2010)](@cite:Oberkampf2010).
 
 ```jldoctest
 julia> using WaterWaveTestSuite; passed(check_order([4,8,16], [1/16,1/64,1/256], 2))

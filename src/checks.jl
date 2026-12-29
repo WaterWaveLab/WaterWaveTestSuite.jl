@@ -34,7 +34,10 @@ A field is a number, an array or a tuple of fields such as `(η, ψ)`. With name
 on both sides, as in `(; η, ψ)`, each field is compared with its namesake. Scale
 the fields and give the allowed absolute error including discretisation.
 For a real floating-point sample and an integer or rational reference, the
-error stays a fraction if rounding it to the field type would change it.
+error stays a fraction if rounding it to the field type would change it,
+avoiding the binary conversion rounding artefacts analysed in
+[Goldberg (1991)](@cite:Goldberg1991), pp. 16–18, and
+[Higham (2002)](@cite:Higham2002), pp. 37–41.
 For complex fields with integer or rational components on one side, the
 comparison uses squared lengths. The reported norm can be rounded.
 
@@ -69,7 +72,11 @@ Compare two invariant values, or a saved sequence `values` of two or more
 observations along a run, and when given compare every observation with `known`
 in the same units. Give a number, a tuple of components or an array for each
 observation. Passing a sequence catches mid-run excursions even when the
-endpoints return to the start. Use an absolute tolerance since the mean can vanish.
+endpoints return to the start, separating truncation drift from deterministic
+round-off accumulation over many steps as discussed by
+[Higham (2002)](@cite:Higham2002), p. 25, and
+[Hairer et al. (2006)](@cite:Hairer2002), pp. 101 and 322–323. Use an absolute
+tolerance since the mean can vanish.
 
 ```jldoctest
 julia> using WaterWaveTestSuite; passed(check_conservation(2, 2; known=1, atol=0))
@@ -121,8 +128,11 @@ end
     check_reversal(u, advance!, reverse!; observe = identity, atol)
 
 Advance twice with a reversal between legs and compare with the reversed
-start. Also reverse twice without advancing to expose spurious gains.
-Both functions change its argument in place. Use `observe` to scale fields.
+start. Also reverse twice without advancing to expose spurious gains, testing
+the `ρ`-reversibility relation `Φ ∘ ρ ∘ Φ = ρ` of
+[Hairer et al. (2003)](@cite:Hairer2003), p. 409, and
+[Hairer et al. (2006)](@cite:Hairer2002), pp. 143–145.
+Both functions change their argument in place. Use `observe` to scale fields.
 
 ```jldoctest
 julia> using WaterWaveTestSuite; passed(check_reversal([1.0], u -> (u .+= 1), u -> (u .*= -1); atol=0))
@@ -175,8 +185,10 @@ times restores the initial state. For a continuous Lie-group action
 `action(u, s)` with two nonzero parameters `(s₁, s₂)` (real scalars for a
 one-parameter group or tuples such as `(s_x, s_y)` for two-dimensional
 translation), pass `parameters = (s₁, s₂)` to check identity `g(0) u = u`,
-composition `g(s₁)(g(s₂) u) = g(s₁ + s₂) u`, and equivariance at both
-parameters.
+composition `g(s₁)(g(s₂) u) = g(s₁ + s₂) u` ([Olver (1993)](@cite:Olver1993),
+pp. 20–21), and equivariance at both parameters
+([Budanur et al. (2015)](@cite:Budanur2015), p. 1;
+[Beyn et al. (2014)](@cite:Beyn2014a), pp. 89 and 106–107).
 
 ```jldoctest
 julia> using WaterWaveTestSuite; passed(check_symmetry([1,2], u -> 2u, reverse; atol=0, order=2))
@@ -251,8 +263,11 @@ ratio_or_zero(x, y) = iszero(y) ? (iszero(x) ? 0 : Inf) : x / y
 
 Compare `solve(T)` across a strictly increasing ladder `types` of concrete
 floating-point types (by default `(Float32, Float64, BigFloat)`) with one
-high-precision `reference`. Insert extended-precision types such as `Double64`
-into `types` without adding runtime dependencies, for example
+high-precision `reference`. Varying arithmetic precision diagnoses rounding
+errors and rounded constants ([Higham (2002)](@cite:Higham2002), p. 17;
+[Goldberg (1991)](@cite:Goldberg1991), pp. 16–18). Insert extended-precision
+types such as `Double64` ([Bailey (2005)](@cite:Bailey2005), pp. 54–56) into
+`types` without adding runtime dependencies, for example
 `types = (Float32, Float64, Double64, BigFloat)`. Load `GenericFFT` beside
 `FFTW` for transforms in `BigFloat`. Require four bits of improvement at every
 step (`16 * ratio ⩽ 1`) to separate genuine convergence from small fluctuations,
@@ -303,6 +318,10 @@ end
 Return a comparison that checks whether `path(seed)` repeats exactly and changes when the seed increases by one.
 Have `path` return the sampled fields as one array.
 Use a path long enough for different seeds to give different observations.
+Exact replay verifies seeded deterministic state wiring only; statistical
+goodness-of-fit and `O(m⁻¹/²)` Monte Carlo sampling error require separate
+ensemble tests ([L'Ecuyer (1992)](@cite:LEcuyer1992);
+[Caflisch (1998)](@cite:Caflisch1998), pp. 4–5).
 
 ```jldoctest
 julia> using WaterWaveTestSuite, Random; passed(check_repeatability(k -> rand(Xoshiro(k), 4), 42))
@@ -335,7 +354,9 @@ Return a comparison that checks whether the states are independent and diagnosti
 Create two states with `make()`. Check finite nonempty observations and
 advance one in place. Diagnostics at both ends and the untouched second
 state must preserve every observed value exactly. Return finite numbers,
-arrays or tuples of them from `diagnose`. Use `(;)` for no diagnostics.
+arrays or tuples of them from `diagnose` to catch silent IEEE 754 `NaN`
+propagation ([Goldberg (1991)](@cite:Goldberg1991), p. 21;
+[Higham (2002)](@cite:Higham2002), pp. 41–42). Use `(;)` for no diagnostics.
 The check stops early with the value one if the first diagnostic changes the
 field or if the run blows up.
 
@@ -377,10 +398,13 @@ end
 
 Call `solve(x)` for every input of `inside`, which must return, and of
 `outside`, which must throw an error of type `error` that explains itself. For
-a solver of water waves let `x` be the relative depth `kd`. The error is that
-of WaterWaveBase unless you name another type. Put the limits themselves in
-`inside` and values just beyond them in `outside`. Each call receives its own
-copy of the input.
+a solver of water waves let `x` be the relative depth `kd`, separating valid
+shallow-water dispersive regimes ([Korteweg and de Vries (1895)](@cite:Korteweg1895),
+pp. 422–423; [Ursell (1953)](@cite:Ursell1953), pp. 685–686;
+[Whitham (1974)](@cite:Whitham1974), p. 462) from shorter waves outside the
+asymptotic range. The error is that of WaterWaveBase unless you name another
+type. Put the limits themselves in `inside` and values just beyond them in
+`outside`. Each call receives its own copy of the input.
 
 ```jldoctest
 julia> using WaterWaveBase, WaterWaveTestSuite

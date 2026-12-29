@@ -7,7 +7,13 @@ Verify the Hilbert-space adjoint pairing identity `⟨J v, w⟩ = ⟨v, J* w⟩`
 linear wave reciprocity `⟨G(+f) s, r⟩ = ⟨s, G(−f) r⟩`) within `atol`, where
 `apply(v)` evaluates `J v` and `adjoint(w)` evaluates `J* w`. Both functions
 receive fresh copies of `v` and `w`. The domain field `v` and codomain field
-`w` may have different layouts for non-square operators.
+`w` may have different layouts for non-square operators. The same identity
+checks transient discrete adjoints built with optimal binomial checkpointing
+([Griewank and Walther (2000)](@cite:Griewank2000), pp. 19–22;
+[Griewank (2003)](@cite:Griewank2003), pp. 350–359;
+[Farrell et al. (2013)](@cite:Farrell2013), pp. C369–C371) as well as linear
+shallow-water tsunami reciprocity ([Korolev (2011)](@cite:Korolev2011),
+p. 3083).
 
 By default `inner` is the sesquilinear Euclidean pairing `∑ conj(a_j) b_j`
 across numbers, arrays, tuples and named tuples. Pass a custom `inner(a, b)`
@@ -19,7 +25,9 @@ zero operator or orthogonal test pair cannot pass unnoticed.
 
 Integer and complex-integer terms are widened before conjugation and summation.
 Floating-point products and sums can lose a small residual through rounding or
-cancellation, even at zero tolerance. For vectors of Float64 use, for example,
+cancellation under IEEE 754 arithmetic ([Goldberg (1991)](@cite:Goldberg1991),
+pp. 16–18; [Higham (2002)](@cite:Higham2002), p. 41), even at zero tolerance.
+For vectors of Float64 use, for example,
 `inner = (a, b) -> sum(conj.(big.(a)) .* big.(b))` with enough BigFloat bits.
 Widen the callbacks too if they lose information before the pairing.
 
@@ -94,16 +102,20 @@ at `h = 0` of `F` at `u` along a nonzero direction `v`.
 With strictly decreasing positive `steps`, evaluate the first-order Taylor
 remainders `R₁(h) = ‖F(u + h v) − F(u) − h dv‖_∞` and require at least two
 resolved adjacent slopes of at least `1.8` (`9/10` of the theoretical order two)
-above `floor` (`64 * eps(T)` by default), failing if remainders rise back above
-the floor. This mode works for real and non-holomorphic complex wave maps alike.
+above `floor` (`64 * eps(T)` by default), following the Taylor remainder test
+of [Farrell et al. (2013)](@cite:Farrell2013), p. C383, and failing if
+remainders rise back above the floor. This mode works for real and
+non-holomorphic complex wave maps alike.
 
 With a single positive `step` and error budget `atol`, compare `dv` directly
 against the `:complex_step` estimate `Im(F(u + i h v)) / h` (requiring real
 fields `u`, `v`, `dv` and an analytic map `F`, free of subtractive
-cancellation), the `:central` difference `(F(u + h v) − F(u − h v)) / (2h)`,
-or the `:forward` difference `(F(u + h v) − F(u)) / h` (exact for linear maps).
-The direct checks return `:unresolved` when any requested component of a
-perturbation vanishes or becomes nonfinite. Try another step or more precision.
+cancellation, see [Lyness and Moler (1967)](@cite:Lyness1967), pp. 202–203,
+and [Squire and Trapp (1998)](@cite:Squire1998), pp. 110–111), the `:central`
+difference `(F(u + h v) − F(u − h v)) / (2h)`, or the `:forward` difference
+`(F(u + h v) − F(u)) / h` (exact for linear maps). The direct checks return
+`:unresolved` when any requested component of a perturbation vanishes or
+becomes nonfinite. Try another step or more precision.
 
 ```jldoctest
 julia> using WaterWaveTestSuite
@@ -219,7 +231,10 @@ end
 
 Verify the Taylor-jet coefficients `jet = (F₀, F₁, …, F_p)` (`p ⩾ 1`) of `F`
 along a ray `U(h) = u + h v` or along a truncated power series
-`series = (U₀, U₁, …, U_q)`.
+`series = (U₀, U₁, …, U_q)`. Such higher-order jets arise in automatic
+differentiation of Taylor series ([Griewank (2003)](@cite:Griewank2003),
+pp. 327–335) and asymptotic numerical path following
+([Najah et al. (1998)](@cite:Najah1998), pp. 31–32).
 
 Check `F₀` against `F(U₀)` and form the remainders
 `R_p(h) = ‖F(U(h)) − ∑_{k=0}^p h^k F_k‖_∞` via Horner evaluation across strictly

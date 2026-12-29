@@ -18,7 +18,7 @@ $ Q(h)=1-i h-h^2/2+i h^3/6, quad h=6/n. $ <factor>
 
 == Which slopes decide? <slope>
 
-Give #name("check_order") positive increasing integer counts $n_j$, errors $E_j ⩾ 0$ and a desired order $p>0$. An error is resolved here only if it exceeds the positive floor $f$. Let $m$ count the initial consecutive resolved entries. A later return above the floor fails the test without a value. Using natural logarithms, compute for the retained entries
+Estimating convergence order from systematic step refinement traces back to the deferred approach to the limit of #cite(<Richardson1911>,form:"prose",supplement:[pp. 310–311]) and #cite(<Richardson1927>,form:"prose",supplement:[pp. 299–302]), and forms the primary acceptance test for numerical code verification in #cite(<Roy2005a>,form:"prose",supplement:[pp. 134–136]) and #cite(<Oberkampf2010>,form:"prose",supplement:[pp. 183–184]). Give #name("check_order") positive increasing integer counts $n_j$, errors $E_j ⩾ 0$ and a desired order $p>0$. An error is resolved here only if it exceeds the positive floor $f$, keeping observed slopes free of finite-precision rounding interference as stressed by #cite(<Roy2005a>,form:"prose",supplement:[p. 136]). Let $m$ count the initial consecutive resolved entries. A later return above the floor fails the test without a value. Using natural logarithms, compute for the retained entries
 $ s_j = frac(log E_j - log E_(j+1),log n_(j+1) - log n_j), quad
   s_min=max(0.9p,p-1/2). $ <slopes>
 The function compares the _smallest_ slope with $s_min$. A deficient slope fails even if it is the only one. If none falls short, the result is unresolved for $m<3$ and passes otherwise. The allowance is a convention of this library. It limits the shortfall to ten per cent of the claimed order or half an order, whichever is smaller.
@@ -36,7 +36,7 @@ Read `data.levels`, `errors`, `used`, `floor` and `slopes` before drawing a conc
 
 == Can a high order hide a mistimed wave? <late>
 
-An order is a statement about ratios. Multiplying all errors by the same constant leaves every slope unchanged while the errors stay above the floor. A second-order solver can therefore be less useful at the available step than an accurate first-order one.
+An order is a statement about ratios. Multiplying all errors by the same constant leaves every slope unchanged while the errors stay above the floor. A second-order solver can therefore be less useful at the available step than an accurate first-order one, because the leading error constant matters alongside the exponent, as emphasized by #cite(<LeVeque2002>,form:"prose",supplement:[p. 150]).
 
 Let the program rotate too far by $3h^3$ at every step. At a time $t$ reached in $n$ steps, the excess angle is $3t^3/n^2$. The numerical wave has unit modulus and its error is
 $ E_n (t)=2 abs(sin((3t^3)/(2 n^2))). $
@@ -58,7 +58,7 @@ In practice estimate the remainder by changing the interval of refinement and th
 
 Compare solutions on a common set of observations. Write $U_h$ for the vector at a fixed time and form
 $ D_h=norm(U_h-U_(h\/r))_∞, quad s=1/(log r) log(D_h/D_(h\/r)). $
-Three solutions give two differences and one slope. The scalar formula with differences of the same sign is given by #cite(<Roache1997>,form:"prose",supplement:[p. 140, Eq. (11)]), who takes it from a paper of de Vahl Davis of 1983. Taking norms admits vectors but discards the direction of the change.
+Three solutions give two differences and one slope. The scalar formula with differences of the same sign is given by #cite(<Roache1997>,form:"prose",supplement:[p. 140, equation 11]), who takes it from a paper of de Vahl Davis of 1983. Taking norms admits vectors but discards the direction of the change.
 
 #proposition[Suppose $U_h=U+C h^p+o(h^p)$ in the maximum norm, with a fixed nonzero vector $C$, $p>0$ and fixed $r>1$. As $h$ tends to zero, $s$ tends to $p$ and the finer error $norm(U_(h/r)-U)_∞$ is asymptotic to $D_h/(r^p - 1)$.]
 #proof[Subtraction leaves $C h^p (1-r^(-p))+o(h^p)$. The triangle inequality in both directions bounds the difference between the norm and $norm(C)_∞ h^p (1-r^(-p))$ by $o(h^p)$. The same argument at $h/r$ gives the slope limit. Dividing by $r^p - 1$ gives $norm(C)_∞ (h/r)^p$, the leading finer error.]
@@ -100,4 +100,4 @@ $ E_j ⩽ E_i exp(-"rate" (N_j-N_i)). $
 
 The threshold $0.34$ lies just below the predicted $0.34657…$. The finest omitted amplitude is $2^(-16)$, below the chosen $2 × 10^(-5)$. The second part advances the retained peak as an oscillator but gives its velocity the opposite sign. Spatial decay at the initial time is insensitive to that sign. Observing the motion detects it.
 
-For a different spectrum, derive a rate from a known tail or measure a range on an independent set of grids. Do not transplant this value to a crest with limited differentiability. An algebraic tail $E_N=C N^(-p)$ gives $(p log 2)/N$ per added point on doubling, which tends to zero. Eventually every fixed positive exponential threshold must fail even for an accurate projection of that wave.
+For a different spectrum, derive a rate from a known tail or measure a range on an independent set of grids. Do not transplant this value to a crest with limited differentiability. As established by the smoothness and spectral-accuracy theorem of #cite(<Trefethen2000>,form:"prose",supplement:[pp. 29–32]), periodic analytic functions enjoy exponential Fourier decay whereas limited smoothness yields only algebraic decay. An algebraic tail $E_N=C N^(-p)$ gives $(p log 2)/N$ per added point on doubling, which tends to zero. Eventually every fixed positive exponential threshold must fail even for an accurate projection of that wave.

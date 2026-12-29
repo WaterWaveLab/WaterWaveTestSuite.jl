@@ -7,7 +7,7 @@ Run the five blocks in order in one Julia session with at least 54 bits of BigFl
 
 ## Predict the pairing
 
-Use dimensionless total depth and velocity, in that order. The flux takes the pair `(H,u)` to `(Hu,u²/2 + H)`. At the state `(2,3)` the tangent sends `(1,2)` to `(7,7)`. Pairing with `(2,−1)` gives seven. Compare `data.lhs` and `data.rhs`.
+Use dimensionless total depth and velocity, in that order. The smooth one-dimensional shallow-water flux takes the pair `(H,u)` to `(Hu,u²/2 + H)` (see [Whitham1974](@cite), p. 460, and [LeVeque2002](@cite), pp. 254–255). At the state `(2,3)` the tangent sends `(1,2)` to `(7,7)`. Pairing with `(2,−1)` gives seven. Compare `data.lhs` and `data.rhs`.
 
 [tut_operators-1](@example)
 
@@ -19,7 +19,7 @@ Replace the transpose with the original action. Predict the new right pairing of
 
 ## Let both actions share a mistake
 
-Replace both by the same diagonal matrix. Their pairing agrees, yet the derivative of the flux exposes the missing coupling. The complex step works here because the flux is a polynomial with real coefficients. See [derivative](@manual).
+Replace both by the same diagonal matrix. Their pairing agrees, yet the derivative of the flux exposes the missing coupling, as in the tangent and adjoint verification workflow of [Farrell2013](@cite), p. C383. The complex step works here without subtractive cancellation because the flux is a polynomial with real coefficients, following [Lyness1967](@cite), pp. 202–203, and [Squire1998](@cite), pp. 110–111. See [derivative](@manual).
 
 [tut_operators-3](@example)
 
@@ -35,7 +35,7 @@ Verify the tangent against the nonlinear map and the transpose against that tang
 
 ## Recover a unit lost to rounding
 
-At `2⁵³` a Float64 sum can absorb a unit. Subtracting the two rounded pairings then hides the entire discrepancy. Supply a wider `inner` to form both products and sums at higher precision. See [trial-operators](@manual).
+At `2⁵³` a Float64 sum can absorb a unit under IEEE 754 round-to-nearest ties-to-even arithmetic (see [Goldberg1991](@cite), pp. 16–18, and [Higham2002](@cite), p. 41). Subtracting the two rounded pairings then hides the entire discrepancy. Supply a wider `inner` to form both products and sums at higher precision. See [trial-operators](@manual).
 
 [tut_operators-5](@example)
 

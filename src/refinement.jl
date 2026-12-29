@@ -7,13 +7,20 @@
 Estimate time order from each adjacent pair of errors. Without an exact
 wave, give `solve(n)` returning the final field for n steps. A constant
 refinement ratio r makes successive differences proportional to
-`hᵖ(1−r⁻ᵖ)` when the leading error is proportional to `hᵖ`.
+`hᵖ(1−r⁻ᵖ)` when the leading error is proportional to `hᵖ`, following the
+deferred-limit principle of [Richardson (1911)](@cite:Richardson1911) and
+[Richardson and Gaunt (1927)](@cite:Richardson1927), the three-level ratio
+formula in [Roache (1997)](@cite:Roache1997), p. 140, and the observed
+order-of-accuracy criteria of [Roy (2005)](@cite:Roy2005a) and
+[Oberkampf and Roy (2010)](@cite:Oberkampf2010).
 
 Require two slopes to see whether decay persists. Allow ten per cent for
 higher terms but at most half an order to separate adjacent integers.
 On unit fields the default floor of 64 spacings at one leaves six bits
-for accumulated rounding. Supply a measured floor for other scales.
-Fewer than three resolved errors cannot establish order.
+for accumulated rounding, preventing finite-precision noise from corrupting
+fine-step slopes as noted by [Roy (2005)](@cite:Roy2005a), p. 136. Supply a
+measured floor for other scales. Fewer than three resolved errors cannot
+establish order.
 
 ```jldoctest
 julia> using WaterWaveTestSuite; passed(check_order([2,4,8,16], n -> [1+1/n^2], 2))
@@ -29,8 +36,11 @@ check_order(steps, errors, order; floor=nothing) =
 
 Return a comparison of the observed decrease in error with the expected algebraic order or exponential rate of spatial convergence.
 Give either an algebraic order with the two-slope rule of `check_order`
-or the least expected decrease of log error per added point, `rate`.
-Use the same rounding floor of 64 spacings for short unit-scale sums.
+([Roache (1997)](@cite:Roache1997), pp. 139–140) or the least expected
+decrease of log error per added point, `rate`, matching the distinction
+between algebraic convergence for finite smoothness and exponential spectral
+convergence for periodic analytic fields in [Trefethen (2000)](@cite:Trefethen2000),
+pp. 29–32. Use the same rounding floor of 64 spacings for short unit-scale sums.
 
 ```jldoctest
 julia> using WaterWaveTestSuite; passed(check_resolution([4,8,16], exp.(-[4,8,16]); rate=0.9))

@@ -17,8 +17,10 @@ Every configuration must return finite fields of identical layout. By default
 `bitwise = false` the measured value is the largest maximum-norm discrepancy
 from the first field, bounded by `atol`. With `bitwise = true` (which requires
 `atol = 0`) the measured value counts configurations that fail exact
-`isequal` agreement (exposing single-ULP drift or signed-zero mismatches across
-thread counts and partitions).
+`isequal` agreement, exposing single-ULP drift or signed-zero mismatches caused
+by floating-point non-associativity across parallel reductions
+([Higham (2002)](@cite:Higham2002), pp. 40–41;
+[Ahrens et al. (2020)](@cite:Ahrens2020), pp. 1–3).
 
 ```jldoctest
 julia> using WaterWaveTestSuite; passed(check_parity([1.0, 2.0], [1.0, 2.0 + 1e-15]; atol=1e-14))

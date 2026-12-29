@@ -2,7 +2,7 @@
 #import "/WaterWaveDocs/manual.typ": *
 = The wave between samples <sampling>
 
-Consider a small standing wave in deep water. Use $1/k$ for length and $1/sqrt(g k)$ for time. The still surface is $z=0$ and $z$ increases upwards. For the mode $cos x$ let the surface displacement be $a q(t) cos x$. A velocity potential $a v(t) e^z cos x$ solves the Laplace equation below the surface and decays with depth. In linear theory the vertical velocity at $z=0$ moves the surface and the pressure condition there gives
+Consider a small standing wave in deep water, first derived from linear surface-wave theory by Poisson in 1818 (see #cite(<Craik2004>,form:"prose",supplement:[pp. 6–7]) and the textbook treatment in #cite(<Dean1991>,form:"prose",supplement:[pp. 86–87])). Use $1/k$ for length and $1/sqrt(g k)$ for time. The still surface is $z=0$ and $z$ increases upwards. For the mode $cos x$ let the surface displacement be $a q(t) cos x$. A velocity potential $a v(t) e^z cos x$ solves the Laplace equation below the surface and decays with depth. In linear theory the vertical velocity at $z=0$ moves the surface and the pressure condition there gives
 $ q'=v, quad v'=-q, quad Z=q+i v, quad Z'=-i Z. $ <mode>
 The small amplitude $a$, counted in units of $1/k$ as well, has been divided out of both observations. In these units $v$ is the potential of the surface at the crest of the mode and also its vertical velocity there. A wave released from rest with $q(0)=1$ has $Z(t)=cos t-i sin t$. We can thus test a solver at any time, without using any of its machinery to predict the answer.
 
@@ -33,7 +33,7 @@ $ E_j=norm(Y(t_j)-X(t_j))_∞, quad max_j E_j ⩽ ε. $ <field>
 
 Neither $Λ$ nor $ε_"ref"$ is measured by the library. For rounded distances include their evaluation error in the budget. Throughout this book statements about computed inequalities assume finite, faithful arithmetic without overflow. Overflow inside the solver or the reference can still corrupt a sample before the comparison.
 
-*How are two numbers subtracted?* Converting $1\/3$ to double precision before subtracting its nearest double hides the rounding error. Every finite binary floating-point number is a fraction $m dot 2^e$ with integer $m$ and $e$. When comparing a real floating-point sample with an integer or rational reference, #name("check_solution") therefore subtracts the fractions exactly. It keeps a rational error whenever conversion to the field type would change it. This also applies when the two roles are reversed. For example, the error between zero and $2^(-1076)$ exceeds a zero budget even though it rounds to zero in double precision.
+*How are two numbers subtracted?* Converting $1\/3$ to double precision before subtracting its nearest double hides the rounding error. Every finite binary floating-point number is a fraction $m dot 2^e$ with integer $m$ and $e$, following the binary IEEE 754 model detailed by #cite(<Goldberg1991>,form:"prose",supplement:[pp. 16–18]) and #cite(<Higham2002>,form:"prose",supplement:[pp. 37–41]). When comparing a real floating-point sample with an integer or rational reference, #name("check_solution") therefore subtracts the fractions exactly. It keeps a rational error whenever conversion to the field type would change it. This also applies when the two roles are reversed. For example, the error between zero and $2^(-1076)$ exceeds a zero budget even though it rounds to zero in double precision.
 
 Other comparisons can round the difference to the field type. A constant such as $π$ paired with a floating-point number first receives 1024 bits. The following bound covers the rounded path. Retaining an exact fraction removes both rounding terms.
 
@@ -56,13 +56,13 @@ Suppose the crest is required to within one millimetre and the velocity to withi
 
 Use a common physical grid. On a periodic interval of length $L$ with $N$ samples starting at zero we use
 $ hat(u)_j = 1/N sum_(l=0)^(N-1) u_l e^(-2π i j l\/N). $
-See #link("https://waterwavelab.org/docs/WaterWaveBase/surface.html")[WaterWaveBase] for reconstruction. Two equal samples need not represent equal continuous waves. Adding $sin(2π N x/L)$ changes nothing at those points. Check a shifted grid or the coefficients of the interpolant as well. When comparing output on different grids, include the cost in accuracy of the transfer between them.
+See #link("https://waterwavelab.org/docs/WaterWaveBase/surface.html")[WaterWaveBase] for reconstruction. Two equal samples need not represent equal continuous waves. Adding $sin(2π N x/L)$ changes nothing at those points, illustrating wavenumber aliasing on a periodic grid as analysed by #cite(<Trefethen2000>,form:"prose",supplement:[pp. 17–19]). Check a shifted grid or the coefficients of the interpolant as well. When comparing output on different grids, include the cost in accuracy of the transfer between them.
 
 *Reading a row.* A result has a name, a verdict, a value and a bound. The field `reason` explains the comparison. The measurements are in `data`. A pass satisfies the stated inequality. A single comparison does not stop your program, unless you interrupt it. If it refuses an input, such as a single time or an empty field, or if your solver raises an error, the row fails, its value and its bound are `missing`, and the error stands in `data.error`. An unresolved row says that the evidence needed to decide is missing. Its value is `missing` too, and `data` holds what was measured. Only a pass makes #name("passed") true.
 
 Use Julia 1.10 or later with WaterWaveTestSuite and WaterWaveBase in one environment. Run each program in a fresh session.
 
-@menu names a first measurement for each suspected error and what else to demand.
+@menu names a first measurement for each suspected error and what else to demand, following the quantitative code-verification principles surveyed by #cite(<Roache1997>,form:"prose",supplement:[pp. 124–125]) and #cite(<Oberkampf2010>,form:"prose",supplement:[pp. 170–171]).
 
 #figure(kind:table,placement:none,table(columns:(1fr,1fr,1fr),align:left,
  table.header([*Suspected error*],[*First measurement*],[*What else to demand*]),

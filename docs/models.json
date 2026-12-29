@@ -13,7 +13,7 @@
     "suits": "Use it for one low standing wave on deep water. It tests the timing and the energy of a solver. Over a flat bed the same two equations hold for every Fourier coefficient of a linear sea except the mean, each with its own unit of time ``1/\\omega(k)``, where ``\\omega(k)`` is its angular frequency.",
     "conserves": "The energy ``(q^2 + v^2)/2``. Two waves of equal energy can still differ in phase.",
     "solutions": "The wave released from ``q = 1`` with ``v = 0`` has ``q = \\cos(t)`` and ``v = -\\sin(t)``. For ``Z = q + iv`` every solution is ``Z(t) = Z(0)\\exp(-it)``.",
-    "source": "Both equations follow from the two conditions of linear theory at the surface. Poisson gave the first sound derivation for standing waves in 1818, see [Craik2004](@cite), pp. 6–7, Fig. 2.",
+    "source": "Both equations follow from the two conditions of linear theory at the surface. Poisson gave the first sound derivation for standing waves in 1818, see [Craik2004](@cite), pp. 6–7, Fig. 2, and a modern textbook treatment of linear standing waves appears in [Dean1991](@cite), pp. 86–87.",
     "use": "Call [`check_solution`](@ref) with the times, the solver and the exact wave `t -> [cis(-t)]`, in this order. The solver on the first page is `t -> [cis(-(1+2π)*t)]`.",
     "covers": ["Mode", "Rest"]
   },
@@ -31,7 +31,7 @@
     "suits": "Use it for long low waves that run one way and keep their form. It tests where a solver puts a wave and what it does with the volume. The answer after whole units of time is a shift of the values, so the allowed error can be zero.",
     "conserves": "The volume ``\\sum_j H_j`` and every other sum ``\\sum_j f(H_j)``, because a shift only rearranges the terms.",
     "solutions": "Every smooth initial profile ``H_0`` that repeats along the channel gives ``H(x,t) = H_0(x - t)``.",
-    "source": "The solution follows from the equation in two lines. The models of [WaterWaveBase](https://waterwavelab.org/docs/WaterWaveBase/models.html) say when real waves depart from it.",
+    "source": "The one-way linear wave equation is the simplest hyperbolic transport model, solved along characteristics by translating the initial profile, see [Whitham1974](@cite), p. 6, and [LeVeque2002](@cite), pp. 17–18. The models of [WaterWaveBase](https://waterwavelab.org/docs/WaterWaveBase/models.html) say when real waves depart from it.",
     "use": "Compute the exact depths at a whole number `t` of time units with `circshift(H, Int(t))` and compare them in [`check_solver`](@ref). A solver that calls `circshift` itself needs a reference computed in another way.",
     "covers": ["Tank"]
   }

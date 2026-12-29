@@ -25,7 +25,7 @@ Read the following fields in `r.data` after a completed comparison. Inspect `r.r
 | `check_taylor(F, u, v, jet; steps)` | `zero_error`, `remainders`, `slopes` | Higher-order errors past `p` |
 | `check_help(m)` | `exports`, `absent`, `executed` | A printed answer that was never tested |
 
-For `check_solver(make; times, atol, exact)`, use a number or `atol(T)`, optionally set `precision_types` for extended-precision ladders, and read the individual rows and `report.unchecked`. The allowance `atol` belongs to the observed field. Give an invariant in other units its own by name, as in `budgets=(energy=1e-6,)`. Reserve part of each allowance for the reference as in [budget](@manual).
+For `check_solver(make; times, atol, exact)`, use a number or `atol(T)`, optionally set `precision_types` for extended-precision ladders, and read the individual rows and `report.unchecked`. The allowance `atol` belongs to the observed field. Give an invariant in other units its own by name, as in `budgets=(energy=1e-6,)`. Reserve part of each allowance for the reference as in [budget](@manual). Every comparison below follows standard numerical verification and floating-point principles, see [Roache1997](@cite), [Higham2002](@cite) and [Oberkampf2010](@cite), with primary sources listed in the bibliography at the end of this page.
 
 ## Verdicts and reports
 

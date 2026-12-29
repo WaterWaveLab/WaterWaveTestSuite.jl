@@ -44,8 +44,13 @@ end
 
 Return a report on `make(T)`, which gives a fresh problem and state. The
 report is a vector of comparisons, and its dictionary `report.unchecked` names
-the missing ones. Give positive times in increasing order. The initial time is added.
-The motion is compared with `exact(T,t)`. For an `AbstractWaveState` this is
+the missing ones, assembling the systematic code-verification checks surveyed
+by [Roache (1997)](@cite:Roache1997), [Roy (2005)](@cite:Roy2005a) and
+[Oberkampf and Roy (2010)](@cite:Oberkampf2010). Give positive times in
+increasing order. The initial time is added.
+The motion is compared with `exact(T,t)` (an exact wave, a manufactured
+solution as in [Roache (2002)](@cite:Roache2002), or a much finer reference
+run). For an `AbstractWaveState` this is
 the surface elevation, and any other state is taken as it is. To compare
 something else, pass `observe(problem, state)`.
 
@@ -56,7 +61,7 @@ quantities in `known`. The rows `conservation.volume` and
 `conservation.excess_volume` check total water volume and signed excess over
 still water separately when supplied. When `arbitrary_precision` is declared,
 `precision_types` sets the precision ladder passed to [`check_precision`](@ref)
-(allowing extended types such as `Double64`).
+(allowing extended types such as `Double64`, see [Bailey (2005)](@cite:Bailey2005)).
 
 A report needs observable motion matching a known solution. Add other
 results by name in `extra` and list indispensable names in `required`.

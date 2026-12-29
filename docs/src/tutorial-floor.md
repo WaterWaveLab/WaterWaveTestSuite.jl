@@ -7,13 +7,13 @@ Run all five blocks in one Julia session. The reference is the unit-frequency mo
 
 ## Predict a ratio
 
-The midpoint rule advances the phase by `2 atan(1/(2n))` per step. Evaluate the final rotation directly to isolate phase error from repeated multiplication. The leading error at unit time is `1/(12n²)`, so doubling the count should divide the error by four. See [trial-floor](@manual) for the derivation.
+The implicit midpoint rule conserves quadratic invariants exactly (see [Hairer2002](@cite), p. 101) and advances the phase by `2 atan(1/(2n))` per step. Evaluate the final rotation directly to isolate phase error from repeated multiplication. The leading error at unit time is `1/(12n²)`, so doubling the count should divide the error by four, matching the classical deferred-limit scaling of [Richardson1911](@cite), pp. 310–311, and the observed order-of-accuracy test of [Roy2005a](@cite), pp. 134–136. See [trial-floor](@manual) for the derivation.
 
 [tut_floor-1](@example)
 
 ## Locate the last useful count
 
-The default floor is `64eps(T)` for unit-scale observations. The check needs three consecutive initial errors above it. Inspect `data.floor` and `data.used`. See [slope](@manual) for the full rule.
+The default floor is `64eps(T)` for unit-scale observations, keeping observed order estimates well above finite-precision rounding (see [Higham2002](@cite), pp. 37–41, and [Roy2005a](@cite), p. 136). The check needs three consecutive initial errors above it. Inspect `data.floor` and `data.used`. See [slope](@manual) for the full rule.
 
 [tut_floor-2](@example)
 

@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 0.1.1
+
+- Add verified primary bibliographic citations across all public Julia docstrings (`src/**/*.jl`), online pages, tutorials, model catalogue entries, and the 48-page PDF manual (`refs.bib` expanded from 8 to 31 verified works), linked directly to the permanent sidebar Bibliography.
+- Include the standard `TagBot` workflow for Julia General registry releases.
+
 ## 0.1.0
 
 - Follow three worked tutorials on sampling times, the rounding floor and testing an adjoint alongside a tangent.

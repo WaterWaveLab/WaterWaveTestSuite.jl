@@ -20,7 +20,7 @@ Start Julia with `julia --project=@WaterWaveLab` for the examples.
 
 ## A wrong wave that passes
 
-A standing wave makes one extra cycle per unit time. Look at the elevation at one antinode at integer times. Then add a measurement halfway through the first interval.
+A standing wave on deep water (derived from linear surface-wave theory by Poisson in 1818, see [Craik2004](@cite), pp. 6–7, and [Dean1991](@cite), pp. 86–87) makes one extra cycle per unit time. Look at the elevation at one antinode at integer times. Then add a measurement halfway through the first interval.
 
 [The exact and erroneous elevations agree at the three circles. Time and elevation are dimensionless.](@drawing:sample)
 
@@ -46,4 +46,4 @@ Choose [when to sample](tutorial-phase.md) in five minutes. Spend ten minutes fi
 
 Use previously chosen scales for each field. Give `atol` in the units of the resulting observations. The result holds `name`, `verdict`, `value`, `bound`, `reason` and `data`. Only `:pass` makes [`passed`](@ref) true for a row. A missing measurement gives no evidence of agreement. A single comparison never stops your program. If it refuses an input or meets an error in your solver, the row fails and keeps the error in `data.error`. A solver report stops with an `ArgumentError` when its times, allowances or names do not fit.
 
-The [two waves](models.md) of the examples are derived from linear theory. For a complete call see the [public names](reference.md). If the verdict is unexpected, [check what was measured](problems.md).
+The [two waves](models.md) of the examples are derived from linear theory. For the broader distinction between quantitative code verification and physical model validation, see [Roache1997](@cite), pp. 124–125, and [Oberkampf2010](@cite), pp. 170–171. For a complete call see the [public names](reference.md). If the verdict is unexpected, [check what was measured](problems.md).
