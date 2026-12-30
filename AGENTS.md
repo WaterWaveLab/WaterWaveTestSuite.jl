@@ -25,9 +25,9 @@ for directional tangents and `check_taylor` for higher-order Taylor jets.
 
 ## Choose a tutorial
 
-Start with [sampling](docs/src/tutorial-phase.md), then [refinement](docs/src/tutorial-floor.md)
-and [operator checks](docs/src/tutorial-operators.md). Run all five blocks of
-each script in order. The [agent guide](docs/agent/SKILL.md) gives the data
+Start with [sampling](docs/src/tutorial-phase.md), then [refinement](docs/src/tutorial-floor.md),
+[operator checks](docs/src/tutorial-operators.md) and [solver reports](docs/src/tutorial-solver-report.md).
+Run all five blocks of each script in order. The [agent guide](docs/agent/SKILL.md) gives the data
 and error conventions. Reproduce the examples with `make tutorials`.
 
 ## Changing the library

@@ -45,4 +45,4 @@ At `2⁵³` a Float64 sum can absorb a unit under IEEE 754 round-to-nearest ties
 
 For solver data, record total depth in metres and positive velocity along the chosen axis in metres per second. Scale by a reference depth and its gravity wave speed. Match cell weights and boundary terms, repeat with independent directions and choose centred differences for nonanalytic operations. A wider sum cannot repair a rounded callback result.
 
-Return to [parity and operators](operators.md) for separate input and output metrics.
+Next [assemble a solver report](tutorial-solver-report.md) or return to [parity and operators](operators.md) for separate input and output metrics.

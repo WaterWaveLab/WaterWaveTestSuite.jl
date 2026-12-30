@@ -8,7 +8,7 @@ export OPENBLAS_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 export MKL_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
-PAGES = index tutorial-phase tutorial-floor tutorial-operators motion refine practice operators reports models problems reference
+PAGES = index tutorial-phase tutorial-floor tutorial-operators tutorial-solver-report motion refine practice operators reports models problems reference
 
 .NOTPARALLEL:
 .PHONY: docs check measure tutorials figures

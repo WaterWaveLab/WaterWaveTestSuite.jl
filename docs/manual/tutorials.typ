@@ -1,9 +1,9 @@
 // Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
 #import "/WaterWaveDocs/manual.typ": *
 #pagebreak(weak:true)
-= Three decisions before trusting a run <tutorials>
+= Four decisions before trusting a run <tutorials>
 
-Start with the output times, then vary the step and finally inspect the operator inside the solver. Each experiment needs only WaterWaveTestSuite. Run its five blocks in order in one fresh Julia session. An assertion stops the script with an `AssertionError` if the observation contradicts the prediction. A predicted `:fail` verdict lets the script continue.
+Choose the output times, vary the step, inspect the operator and assemble a solver report. The last experiment also uses WaterWaveBase. Run the five blocks of each experiment in order in a fresh Julia session. An assertion stops the script with an `AssertionError` if the observation contradicts the prediction. A predicted `:fail` verdict lets the script continue.
 
 == When should I sample the wave? <trial-phase>
 
@@ -106,3 +106,65 @@ For $v=(1,2)$ and $w=(2,-1)$ we have $J v=(7,7)$ and $J^T w=(5,1)$. Both Euclide
 #example("tut_operators-5")
 
 For a grid, scale depth in metres by a chosen depth $H_0$ and velocity in metres per second by $sqrt(g H_0)$. Specify the positive axis. Match cell weights and boundary terms. Try independent directions and use centred differences for nonanalytic operations. Widen the callbacks themselves if they have already lost significant digits.
+
+#pagebreak()
+#show raw.where(block:true): set par(leading:0.34em)
+== Which checks complete a solver report? <trial-solver-report>
+
+A wave passes its elevation and velocity test yet comes back almost six per cent too low. Which comparison catches the loss?
+
+*Predict the return.* Combine two of Poisson’s modes from @sampling a quarter wavelength apart (see #cite(<Craik2004>,form:"prose",supplement:[pp. 6–7])). Take dimensionless gravity one and wavenumber two in deep water. The frequency is $ω=sqrt(2)$ and the period is $2π/ω$. Divide elevation by the small amplitude and upward surface velocity by amplitude times $ω$. Over one wavelength the two fields are
+$ vec(cos(2x-ω t),sin(2x-ω t)) = mat(cos(ω t),sin(ω t);-sin(ω t),cos(ω t)) vec(cos(2x),sin(2x)). $
+Each column of the matrix $U$ rotates as in @mode at frequency $ω$. The normalised energy is half the sum of the four squared entries, hence one (see #cite(<Dean1991>,form:"prose",supplement:[pp. 62–63, 66 and 95–97])). After two legs of three units with velocity reversed between them, expect the initial elevation and the opposite velocity.
+
+Give #name("check_solver") fresh states at times one and three and allow $0.04$ per coefficient. Compare two rotations through half the angle with the full rotation. Start with all flags off.
+
+#example("tut_solver_report-1")
+
+#pagebreak(weak:true)
+*Require the evidence.* The `Report` returned by `check_solver` contains only the state and solution rows. Its dictionary `unchecked` lists eight omissions, including conservation, reversal and precision. An undeclared property such as preserving rest can escape even that list.
+
+Switch on the five flags. Give the energy target in `known` and its allowance in `budgets`. For the reversal of @return, following #cite(<Hairer2002>,form:"prose",supplement:[p. 144]), let $J$ negate the second row. The exact rotation $F_t$ satisfies $F_t J F_t = J$. Hence the target is $J U(0)=mat(1,0;0,-1)$ and the predicted error is zero.
+
+Rest and differentiability need experiments. Demand a shift and an order measurement in `required` as well. Predict four unresolved rows.
+
+#example("tut_solver_report-2")
+
+A missing required measurement blocks a pass. See @required for the rules.
+
+*Let the crest leak away.* Keep every bound and multiply both fields by $exp(-t/100)$ on each leg. The maximum coefficient error on the outward leg is at most $1-exp(-3/100)<0.04$. Energy is quadratic, so the loss measured at time three equals the amplitude loss after two legs,
+$ 1-E(3) = 1-exp(-6/100) approx 0.0582355. $
+The largest initial coefficient has magnitude one, so this is the return error too.
+
+#example("tut_solver_report-3")
+
+#pagebreak(weak:true)
+#animation("report_reversal", placement:none, width:98%, caption:[The dotted profile marks the start. After velocity reversal at time three the wave clock runs back to zero while elapsed time reaches six. The damped crest returns 5.82 per cent low and has lost 11.31 per cent of its energy. (Animated on the online tutorial page.)]) <fig-report_reversal>
+
+The precision row fails too, since more digits cannot remove damping. The energy row compares only the start and the end of the outward leg. The curves also show intermediate values and the second leg, where the energy ends at $exp(-12/100)$. To make an interior excursion count, use #name("check_conservation") on a sequence.
+
+*Complete the report.* Remove damping and tighten the field allowance to `32eps(T)`. Supply the four experiments in `extra`. First evolve zero at both times. Next vary the initial amplitude. By linearity the derivative of $F_1(A U(0))$ with respect to $A$ is the unit wave at time one. A centred difference at $A=1$ with offsets $±1/2$ recovers it up to rounding. Then translate the profile a quarter wavelength to the right. This sends the two columns $(a,b)$ to $(-b,a)$. Shifting the columns commutes with rotating each one and four shifts restore the original pair.
+
+What can have a measured order when the time evolution is exact? Read a gauge at the origin, where the scaled elevation is $q(t)=cos(ω t)$. Estimate the upward speed at time one from two readings a distance $h=1/n$ to either side. The sine addition formula gives
+$ (q(1+h)-q(1-h))/(2 h) = -ω sin(ω) (sin(ω h))/(ω h). $
+The last factor is $1-ω^2 h^2/6 + O(h^4)$. Halving the spacing should divide the error by nearly four. This test of order concerns the gauge estimate alone, following the centred difference analysis of #cite(<Richardson1911>,form:"prose",supplement:[pp. 310–311]) and the observed order criterion of #cite(<Roy2005a>,form:"prose",supplement:[pp. 134–136]).
+
+#pagebreak(weak:true)
+#example("tut_solver_report-4")
+
+#drawing("report_matrix", placement:none, width:98%, caption:[The table follows the nine rows of the full report. Absent rows were never requested. Missing evidence makes a requested row unresolved. Of the three damped errors shown, only the solution error lies below its bound. The dotted line marks equality.]) <fig-report_matrix>
+
+All nine rows pass. Three entries remain in `sr_ok.unchecked`. This single mode has no spatial mesh to refine, no random seed to replay and no public module whose help to inspect.
+
+#pagebreak(weak:true)
+*Find the hidden rounding.* Use the usual 256 bits for `BigFloat`. Replace `sqrt(T(2))` by `T(sqrt(2.0))` in the solver alone. Widening the rounded frequency cannot restore the lost digits (see #cite(<Higham2002>,form:"prose",supplement:[pp. 17 and 38])). Keep the independent reference in the requested arithmetic.
+
+First jump from `Float32` straight to `BigFloat`. The gain exceeds four bits but a fixed $10^(-12)$ accepts an error near $2.6 times 10^(-16)$. A bound computed in `BigFloat` rejects the same numbers. Then insert `Float64` between them. By @precision each step must reduce the error at least sixteenfold. The last pair now exposes the plateau even with the fixed allowance.
+
+#example("tut_solver_report-5")
+
+#drawing("report_precision_reversal", placement:none, width:98%, caption:[The shaded return leg ends at the original height only for the clean wave. The right panel compares the final outward errors without damping. The first two pairs coincide. Only the generic frequency gains the extra digits of BigFloat.]) <fig-report_precision_reversal>
+
+For your own solver, fix units, signs, bounds and required rows first. Start afresh at each time and observe every active field. Compare with an independent moving solution and known invariants, then account for every omission. Agreement checks the implementation of the chosen equations. Deciding whether those equations fit the sea is a separate question (see #cite(<Roache1997>,form:"prose",supplement:[section on verification and validation]) and #cite(<Oberkampf2010>,form:"prose",supplement:[pp. 170–171])).
+
+#pagebreak(weak:true)

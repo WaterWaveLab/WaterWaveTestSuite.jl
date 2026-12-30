@@ -28,9 +28,9 @@ A standing wave on deep water (derived from linear surface-wave theory by Poisso
 
 The program tests the complex amplitude, so it sees velocity as well as elevation. Look for the largest discrepancy in `r.data.errors` and read the time at the same index in `r.data.times`. The derivation and a way to choose the sampling times are in [sampling](@manual).
 
-## Three decisions before trusting a run
+## Four decisions before trusting a run
 
-Choose [when to sample](tutorial-phase.md) in five minutes. Spend ten minutes finding [which refinements still measure order](tutorial-floor.md). Then take fifteen minutes to [separate a wrong adjoint from a wrong tangent](tutorial-operators.md). Each tutorial runs in a fresh Julia session and uses only WaterWaveTestSuite.
+Choose [when to sample](tutorial-phase.md) in five minutes. Spend ten minutes finding [which refinements still measure order](tutorial-floor.md). Then take fifteen minutes to [separate a wrong adjoint from a wrong tangent](tutorial-operators.md). Finish with a twenty-minute experiment on [which checks complete a solver report](tutorial-solver-report.md). Run each tutorial in a fresh Julia session. The first three use only WaterWaveTestSuite. The fourth also uses WaterWaveBase.
 
 ## Choose the observation before the run
 

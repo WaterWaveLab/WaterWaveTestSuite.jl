@@ -16,7 +16,7 @@ In the Julia REPL, open `?check_order` for the observed order and the evidence n
 
 ## Documentation
 
-Start with [sampling and phase](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-phase.md), then [the rounding floor](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-floor.md) and [testing the adjoint and tangent](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-operators.md). Run each five-step tutorial in a fresh Julia session. The [agent guide](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveTestSuite.jl/main/docs/agent/SKILL.md) explains verdicts and failure modes.
+Start with [sampling and phase](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-phase.md), then [the rounding floor](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-floor.md), [testing the adjoint and tangent](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-operators.md) and [a complete solver report](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-solver-report.md). Run each five-step tutorial in a fresh Julia session. The [agent guide](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveTestSuite.jl/main/docs/agent/SKILL.md) explains verdicts and failure modes.
 
 - [Getting started](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveTestSuite.jl/main/README.md): Run a rotating wave and browse all fifteen comparisons.
 - [Interface and tests](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveTestSuite.jl/main/AGENTS.md): Find the conventions and the test commands.

@@ -3,6 +3,8 @@
 
 Decide which checks a solver must pass and identify missing evidence in its report. Use [`check_solver`](@ref) for a [WaterWaveBase solver](https://waterwavelab.org/docs/WaterWaveBase/solver.html) with an independently known motion.
 
+Follow [a wave out and back](tutorial-solver-report.md) to see a passing report omit eight checks, then require the missing evidence.
+
 ## What counts
 
 Return a fresh problem and state from `make(T)`. Use at least two distinct increasing positive times. The library adds zero by reading the initial state directly. Test `evolve!` for zero duration separately. Supply `exact(T, t)` in the units and layout of what is observed. This is the surface elevation of an `AbstractWaveState` and the state itself otherwise. Pass `observe(problem, state)` to compare something else. Give the allowed error in `atol`, a number or a function `atol(T)`, and name in `budgets` the invariants that need another one, for example `budgets=(energy=1e-6,)`. Both paths must move farther than the tolerance from their starts.

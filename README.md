@@ -92,8 +92,9 @@ shows how to measure order without a solver interface.
 A zero mean hides its loss. A repeated seed can reproduce the wrong variance.
 Choose a wave that exposes the [suspected error](https://waterwavelab.org/docs/WaterWaveTestSuite/problems.html).
 
-Try the [three tutorials](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-phase.html)
-on timing, rounding and adjoints. Run `make tutorials` to replay them.
+Try the four tutorials, from [sampling](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-phase.html)
+through rounding and adjoints to [a complete solver report](https://waterwavelab.org/docs/WaterWaveTestSuite/tutorial-solver-report.html).
+Run `make tutorials` to replay them.
 See [validation](VALIDATION.md) and [support](SUPPORT.md).
 
 ## Checks and licence

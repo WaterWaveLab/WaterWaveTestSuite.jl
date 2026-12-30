@@ -1,0 +1,1163 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 316.47976" role="img" aria-label="A velocity flip at time three sends both waves back to the origin. Only the clean crest regains its height and retains all its energy." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="report_reversal-figure_1">
+  <g id="report_reversal-patch_1">
+   <path d="M 0 316.47976  L 439.67952 316.47976  L 439.67952 0  L 0 0  L 0 316.47976  z " fill="none" />
+  </g>
+  <g id="report_reversal-axes_1">
+   <g id="report_reversal-patch_2">
+    <path d="M 61.915234 92.349402  L 291.044438 92.349402  L 291.044438 39.794001  L 61.915234 39.794001  L 61.915234 92.349402  z " fill="none" />
+   </g>
+   <g id="report_reversal-matplotlib.axis_1">
+    <g id="report_reversal-xtick_1">
+     <g id="report_reversal-line2d_1">
+      <defs>
+       <path id="report_reversal-m0a41bd01b7" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="61.915234" y="92.349402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_2">
+     <g id="report_reversal-line2d_2">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="119.197535" y="92.349402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_3">
+     <g id="report_reversal-line2d_3">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="176.479836" y="92.349402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_4">
+     <g id="report_reversal-line2d_4">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="233.762137" y="92.349402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_5">
+     <g id="report_reversal-line2d_5">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="291.044438" y="92.349402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-matplotlib.axis_2">
+    <g id="report_reversal-ytick_1">
+     <g id="report_reversal-line2d_6">
+      <defs>
+       <path id="report_reversal-m102592e8d9" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="88.34094" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_1">
+      
+      <g transform="translate(45.772734 91.656291) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="report_reversal-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="report_reversal-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#report_reversal-LinLibertineO-2212" />
+       <use xlink:href="#report_reversal-LinLibertineO-31" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_2">
+     <g id="report_reversal-line2d_7">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="66.071702" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_2">
+      
+      <g transform="translate(50.997734 69.387053) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="report_reversal-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_3">
+     <g id="report_reversal-line2d_8">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="43.802464" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_3">
+      
+      <g transform="translate(50.997734 47.117816) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-text_4">
+     
+     <g transform="translate(13.640977 62.881178) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="report_reversal-LinLibertineO-4f" d="M 2118 3981  C 2963 3981 3648 3277 3648 1984  C 3648 838 3098 166 2368 166  C 1587 166 851 864 851 2093  C 851 3437 1485 3981 2118 3981  z M 4262 2106  C 4262 3430 3347 4211 2202 4211  C 960 4211 237 3219 237 1984  C 237 723 1152 -64 2240 -64  C 2944 -64 3514 237 3866 742  C 4122 1101 4262 1568 4262 2106  z " transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#report_reversal-LinLibertineO-4f" />
+      <use xlink:href="#report_reversal-LinLibertineO-75" transform="translate(70.199982 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-74" transform="translate(123.299973 0)" />
+     </g>
+     
+     <g transform="translate(12.160312 74.133241) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="report_reversal-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#report_reversal-LinLibertineO-74" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(31.599991 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-3d" transform="translate(56.599976 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(111.59996 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(136.599945 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-line2d_9">
+    <path d="M 61.915234 43.802464  L 65.495378 43.909697  L 69.075522 44.230361  L 72.655666 44.76137  L 76.23581 45.497609  L 79.815953 46.431987  L 84.291133 47.864711  L 88.766313 49.571285  L 93.241493 51.52604  L 98.611708 54.157713  L 103.981924 57.047287  L 111.142212 61.192484  L 124.567751 69.339278  L 132.623075 74.08629  L 138.888326 77.520378  L 144.258542 80.199157  L 148.733722 82.200132  L 153.208901 83.958521  L 157.684081 85.447876  L 161.264225 86.430456  L 164.844369 87.216971  L 168.424513 87.799845  L 172.004656 88.173465  L 175.5848 88.334233  L 179.164944 88.2806  L 182.745088 88.013084  L 186.325232 87.53426  L 189.905376 86.84874  L 193.485519 85.963126  L 197.065663 84.885947  L 201.540843 83.286055  L 206.016023 81.427244  L 210.491202 79.337471  L 215.861418 76.569348  L 222.12667 73.057155  L 230.181993 68.254469  L 246.292641 58.569422  L 252.557892 55.095235  L 257.928108 52.370963  L 262.403288 50.324973  L 266.878467 48.515828  L 271.353647 46.970739  L 274.933791 45.940549  L 278.513935 45.104233  L 282.094079 44.469845  L 285.674222 44.043495  L 289.254366 43.829288  L 291.044438 43.802464  L 291.044438 43.802464  " clip-path="url(#report_reversal-pd60c835d74)" fill="none" stroke-dasharray="1.92,1.92" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.2" />
+   </g>
+   <g id="report_reversal-line2d_10">
+    <path d="M 61.915234 66.071702  L 291.044438 66.071702  " clip-path="url(#report_reversal-pd60c835d74)" fill="none" stroke="#c7cdd4" stroke-width="0.6" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-line2d_11">
+    <path d="M 61.915234 43.802464  L 65.495378 43.909697  L 69.075522 44.230361  L 72.655666 44.76137  L 76.23581 45.497609  L 79.815953 46.431987  L 84.291133 47.864711  L 88.766313 49.571285  L 93.241493 51.52604  L 98.611708 54.157713  L 103.981924 57.047287  L 111.142212 61.192484  L 124.567751 69.339278  L 132.623075 74.08629  L 138.888326 77.520378  L 144.258542 80.199157  L 148.733722 82.200132  L 153.208901 83.958521  L 157.684081 85.447876  L 161.264225 86.430456  L 164.844369 87.216971  L 168.424513 87.799845  L 172.004656 88.173465  L 175.5848 88.334233  L 179.164944 88.2806  L 182.745088 88.013084  L 186.325232 87.53426  L 189.905376 86.84874  L 193.485519 85.963126  L 197.065663 84.885947  L 201.540843 83.286055  L 206.016023 81.427244  L 210.491202 79.337471  L 215.861418 76.569348  L 222.12667 73.057155  L 230.181993 68.254469  L 246.292641 58.569422  L 252.557892 55.095235  L 257.928108 52.370963  L 262.403288 50.324973  L 266.878467 48.515828  L 271.353647 46.970739  L 274.933791 45.940549  L 278.513935 45.104233  L 282.094079 44.469845  L 285.674222 44.043495  L 289.254366 43.829288  L 291.044438 43.802464  L 291.044438 43.802464  " clip-path="url(#report_reversal-pd60c835d74)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-line2d_12">
+    <path d="M 61.915234 43.802464  L 65.495378 43.909697  L 69.075522 44.230361  L 72.655666 44.76137  L 76.23581 45.497609  L 79.815953 46.431987  L 84.291133 47.864711  L 88.766313 49.571285  L 93.241493 51.52604  L 98.611708 54.157713  L 103.981924 57.047287  L 111.142212 61.192484  L 124.567751 69.339278  L 132.623075 74.08629  L 138.888326 77.520378  L 144.258542 80.199157  L 148.733722 82.200132  L 153.208901 83.958521  L 157.684081 85.447876  L 161.264225 86.430456  L 164.844369 87.216971  L 168.424513 87.799845  L 172.004656 88.173465  L 175.5848 88.334233  L 179.164944 88.2806  L 182.745088 88.013084  L 186.325232 87.53426  L 189.905376 86.84874  L 193.485519 85.963126  L 197.065663 84.885947  L 201.540843 83.286055  L 206.016023 81.427244  L 210.491202 79.337471  L 215.861418 76.569348  L 222.12667 73.057155  L 230.181993 68.254469  L 246.292641 58.569422  L 252.557892 55.095235  L 257.928108 52.370963  L 262.403288 50.324973  L 266.878467 48.515828  L 271.353647 46.970739  L 274.933791 45.940549  L 278.513935 45.104233  L 282.094079 44.469845  L 285.674222 44.043495  L 289.254366 43.829288  L 291.044438 43.802464  L 291.044438 43.802464  " clip-path="url(#report_reversal-pd60c835d74)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="report_reversal-patch_3">
+    <path d="M 61.915234 92.349402  L 61.915234 39.794001  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-patch_4">
+    <path d="M 61.915234 92.349402  L 291.044438 92.349402  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-text_5">
+    
+    <g transform="translate(143.568899 33.794001) scale(0.1 -0.1)" fill="#1c1c1c">
+     <defs>
+      <path id="report_reversal-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#report_reversal-LinLibertineO-53" />
+     <use xlink:href="#report_reversal-LinLibertineO-63" transform="translate(48.499985 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(91.299973 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6c" transform="translate(136.999969 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(163.399963 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-64" transform="translate(208.09996 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(258.699951 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(283.699936 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6c" transform="translate(328.399933 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(354.799927 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-76" transform="translate(399.499924 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(449.199921 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-74" transform="translate(494.899918 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-69" transform="translate(526.499908 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6f" transform="translate(553.599899 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6e" transform="translate(603.999893 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="report_reversal-axes_2">
+   <g id="report_reversal-patch_5">
+    <path d="M 320.074918 92.349402  L 434.63952 92.349402  L 434.63952 39.794001  L 320.074918 39.794001  L 320.074918 92.349402  z " fill="none" />
+   </g>
+   <g id="report_reversal-matplotlib.axis_3">
+    <g id="report_reversal-xtick_6">
+     <g id="report_reversal-line2d_13">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="323.988616" y="92.349402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_7">
+     <g id="report_reversal-line2d_14">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="377.357219" y="92.349402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_8">
+     <g id="report_reversal-line2d_15">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="430.725822" y="92.349402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-matplotlib.axis_4">
+    <g id="report_reversal-ytick_4">
+     <g id="report_reversal-line2d_16">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="88.427358" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_6">
+      
+      <g transform="translate(309.109918 91.742709) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_5">
+     <g id="report_reversal-line2d_17">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="64.895088" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_7">
+      
+      <g transform="translate(309.109918 68.21044) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="report_reversal-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#report_reversal-LinLibertineO-36" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_6">
+     <g id="report_reversal-line2d_18">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="41.362819" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_8">
+      
+      <g transform="translate(304.739918 44.678171) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="report_reversal-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+       <use xlink:href="#report_reversal-LinLibertineO-32" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-line2d_19">
+    <path d="M 377.357219 92.349402  L 377.357219 39.794001  " clip-path="url(#report_reversal-p984ae72112)" fill="none" stroke-dasharray="1.6,1.6" stroke-dashoffset="0" stroke="#c7cdd4" />
+   </g>
+   <g id="report_reversal-line2d_20">
+    <path d="M 323.988616 88.427358  " clip-path="url(#report_reversal-p984ae72112)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    <defs>
+     <path id="report_reversal-ma156b5cbd5" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#report_reversal-p984ae72112)">
+     <use xlink:href="#report_reversal-ma156b5cbd5" x="323.988616" y="88.427358" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="report_reversal-line2d_21">
+    <path d="M 323.988616 88.427358  " clip-path="url(#report_reversal-p984ae72112)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    <defs>
+     <path id="report_reversal-mef1c09dee8" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#report_reversal-p984ae72112)">
+     <use xlink:href="#report_reversal-mef1c09dee8" x="323.988616" y="88.427358" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="report_reversal-patch_6">
+    <path d="M 320.074918 92.349402  L 320.074918 39.794001  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-patch_7">
+    <path d="M 320.074918 92.349402  L 434.63952 92.349402  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-text_9">
+    
+    <g transform="translate(346.656438 33.794001) scale(0.1 -0.1)" fill="#1c1c1c">
+     <defs>
+      <path id="report_reversal-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-25" d="M 2771 531  C 2771 902 3034 1440 3347 1440  C 3437 1440 3616 1382 3616 1050  C 3616 691 3405 122 3053 122  C 2931 122 2771 198 2771 531  z M 2419 627  C 2419 288 2624 -77 3014 -77  C 3546 -77 3827 627 3827 1056  C 3827 1523 3533 1638 3277 1638  C 2803 1638 2419 1152 2419 627  z M 2330 3334  C 2214 3334 1990 3334 1645 3494  C 1581 3571 1395 3654 1216 3654  C 755 3654 365 3200 365 2637  C 365 2310 557 1939 954 1939  C 1491 1939 1773 2662 1773 3072  C 1773 3130 1766 3187 1754 3232  C 1875 3162 2118 3098 2266 3098  C 2458 3098 2707 3123 2950 3219  L 653 19  L 870 -77  L 3494 3578  L 3290 3680  C 3091 3411 2598 3334 2330 3334  z M 710 2547  C 710 2918 973 3456 1286 3456  C 1402 3456 1562 3386 1562 3066  C 1562 2694 1344 2138 992 2138  C 877 2138 710 2214 710 2547  z " transform="scale(0.015625)" />
+      <path id="report_reversal-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#report_reversal-LinLibertineO-45" />
+     <use xlink:href="#report_reversal-LinLibertineO-6e" transform="translate(55.699997 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(109.899994 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-72" transform="translate(154.599991 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-67" transform="translate(191.799988 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-79" transform="translate(241.799973 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(293.299957 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6c" transform="translate(318.299942 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6f" transform="translate(344.699936 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-73" transform="translate(395.09993 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-74" transform="translate(434.099915 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(465.699905 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-28" transform="translate(490.69989 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-25" transform="translate(520.499878 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-29" transform="translate(584.199875 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="report_reversal-axes_3">
+   <g id="report_reversal-patch_8">
+    <path d="M 61.915234 155.652308  L 291.044438 155.652308  L 291.044438 103.096907  L 61.915234 103.096907  L 61.915234 155.652308  z " fill="none" />
+   </g>
+   <g id="report_reversal-matplotlib.axis_5">
+    <g id="report_reversal-xtick_9">
+     <g id="report_reversal-line2d_22">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="61.915234" y="155.652308" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_10">
+     <g id="report_reversal-line2d_23">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="119.197535" y="155.652308" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_11">
+     <g id="report_reversal-line2d_24">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="176.479836" y="155.652308" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_12">
+     <g id="report_reversal-line2d_25">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="233.762137" y="155.652308" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_13">
+     <g id="report_reversal-line2d_26">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="291.044438" y="155.652308" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-matplotlib.axis_6">
+    <g id="report_reversal-ytick_7">
+     <g id="report_reversal-line2d_27">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="151.643845" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_10">
+      
+      <g transform="translate(45.772734 154.959197) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-2212" />
+       <use xlink:href="#report_reversal-LinLibertineO-31" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_8">
+     <g id="report_reversal-line2d_28">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="129.374607" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_11">
+      
+      <g transform="translate(50.997734 132.689959) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_9">
+     <g id="report_reversal-line2d_29">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="107.10537" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_12">
+      
+      <g transform="translate(50.997734 110.420721) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-text_13">
+     
+     <g transform="translate(5.04 126.184084) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="report_reversal-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#report_reversal-LinLibertineO-52" />
+      <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-76" transform="translate(103.399994 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(153.099991 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-72" transform="translate(197.799988 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-73" transform="translate(234.999985 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(273.999969 0)" />
+     </g>
+     
+     <g transform="translate(12.160312 137.436147) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="report_reversal-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#report_reversal-LinLibertineO-74" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(31.599991 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-3d" transform="translate(56.599976 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(111.59996 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-33" transform="translate(136.599945 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-line2d_30">
+    <path d="M 61.915234 107.10537  L 65.495378 107.212602  L 69.075522 107.533267  L 72.655666 108.064276  L 76.23581 108.800514  L 79.815953 109.734893  L 84.291133 111.167617  L 88.766313 112.874191  L 93.241493 114.828946  L 98.611708 117.460618  L 103.981924 120.350192  L 111.142212 124.49539  L 124.567751 132.642183  L 132.623075 137.389196  L 138.888326 140.823284  L 144.258542 143.502062  L 148.733722 145.503038  L 153.208901 147.261427  L 157.684081 148.750782  L 161.264225 149.733362  L 164.844369 150.519876  L 168.424513 151.10275  L 172.004656 151.47637  L 175.5848 151.637138  L 179.164944 151.583506  L 182.745088 151.31599  L 186.325232 150.837166  L 189.905376 150.151646  L 193.485519 149.266032  L 197.065663 148.188852  L 201.540843 146.588961  L 206.016023 144.73015  L 210.491202 142.640377  L 215.861418 139.872254  L 222.12667 136.360061  L 230.181993 131.557374  L 246.292641 121.872327  L 252.557892 118.39814  L 257.928108 115.673869  L 262.403288 113.627878  L 266.878467 111.818733  L 271.353647 110.273645  L 274.933791 109.243455  L 278.513935 108.407139  L 282.094079 107.772751  L 285.674222 107.346401  L 289.254366 107.132194  L 291.044438 107.10537  L 291.044438 107.10537  " clip-path="url(#report_reversal-p7721ae1b9c)" fill="none" stroke-dasharray="1.92,1.92" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.2" />
+   </g>
+   <g id="report_reversal-line2d_31">
+    <path d="M 61.915234 129.374607  L 291.044438 129.374607  " clip-path="url(#report_reversal-p7721ae1b9c)" fill="none" stroke="#c7cdd4" stroke-width="0.6" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-line2d_32">
+    <path d="M 61.915234 139.455042  L 67.28545 142.259576  L 71.76063 144.386027  L 76.23581 146.286692  L 80.710989 147.932983  L 85.186169 149.30014  L 88.766313 150.178919  L 92.346457 150.857342  L 95.926601 151.328875  L 99.506744 151.588976  L 103.086888 151.63514  L 106.667032 151.466923  L 110.247176 151.085946  L 113.82732 150.495876  L 117.407463 149.702396  L 120.987607 148.713149  L 125.462787 147.215978  L 129.937967 145.450457  L 134.413146 143.443139  L 139.783362 140.757927  L 145.153578 137.826301  L 152.313866 133.644438  L 175.5848 119.784526  L 180.955016 116.939263  L 186.325232 114.363188  L 190.800411 112.462523  L 195.275591 110.816232  L 199.750771 109.449075  L 203.330915 108.570295  L 206.911059 107.891873  L 210.491202 107.42034  L 214.071346 107.160239  L 217.65149 107.114075  L 221.231634 107.282292  L 224.811778 107.663269  L 228.391921 108.253339  L 231.972065 109.046819  L 235.552209 110.036066  L 240.027389 111.533237  L 244.502569 113.298758  L 248.977748 115.306076  L 254.347964 117.991288  L 259.71818 120.922914  L 266.878467 125.104777  L 290.149402 138.964689  L 291.044438 139.455042  L 291.044438 139.455042  " clip-path="url(#report_reversal-p7721ae1b9c)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-line2d_33">
+    <path d="M 61.915234 139.15712  L 67.28545 141.878768  L 72.655666 144.329738  L 77.130846 146.126965  L 81.606025 147.672221  L 86.081205 148.942264  L 89.661349 149.747161  L 93.241493 150.355859  L 96.821637 150.762497  L 100.40178 150.963157  L 103.981924 150.955908  L 107.562068 150.740819  L 111.142212 150.319962  L 114.722356 149.697389  L 118.302499 148.879097  L 122.777679 147.593181  L 127.252859 146.03324  L 131.728039 144.222738  L 136.203218 142.188907  L 141.573434 139.496795  L 147.838686 136.083429  L 155.894009 131.419338  L 172.004656 122.024544  L 178.269908 118.658333  L 183.640124 116.02063  L 188.115304 114.04112  L 192.590483 112.292241  L 197.065663 110.800296  L 201.540843 109.587726  L 205.120987 108.831224  L 208.701131 108.272567  L 212.281274 107.917133  L 215.861418 107.768347  L 219.441562 107.827641  L 223.021706 108.094444  L 226.60185 108.566187  L 230.181993 109.238326  L 233.762137 110.104389  L 238.237317 111.446794  L 242.712497 113.05885  L 247.187676 114.91631  L 251.662856 116.991236  L 257.033072 119.724059  L 263.298324 123.171967  L 272.248683 128.387989  L 285.674222 136.223711  L 291.044438 139.15712  L 291.044438 139.15712  " clip-path="url(#report_reversal-p7721ae1b9c)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="report_reversal-patch_9">
+    <path d="M 61.915234 155.652308  L 61.915234 103.096907  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-patch_10">
+    <path d="M 61.915234 155.652308  L 291.044438 155.652308  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="report_reversal-axes_4">
+   <g id="report_reversal-patch_11">
+    <path d="M 320.074918 155.652308  L 434.63952 155.652308  L 434.63952 103.096907  L 320.074918 103.096907  L 320.074918 155.652308  z " fill="none" />
+   </g>
+   <g id="report_reversal-matplotlib.axis_7">
+    <g id="report_reversal-xtick_14">
+     <g id="report_reversal-line2d_34">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="323.988616" y="155.652308" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_15">
+     <g id="report_reversal-line2d_35">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="377.357219" y="155.652308" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_16">
+     <g id="report_reversal-line2d_36">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="430.725822" y="155.652308" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-matplotlib.axis_8">
+    <g id="report_reversal-ytick_10">
+     <g id="report_reversal-line2d_37">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="151.730263" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_14">
+      
+      <g transform="translate(309.109918 155.045615) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_11">
+     <g id="report_reversal-line2d_38">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="128.197994" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_15">
+      
+      <g transform="translate(309.109918 131.513346) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-36" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_12">
+     <g id="report_reversal-line2d_39">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="104.665725" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_16">
+      
+      <g transform="translate(304.739918 107.981076) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+       <use xlink:href="#report_reversal-LinLibertineO-32" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-line2d_40">
+    <path d="M 377.357219 155.652308  L 377.357219 103.096907  " clip-path="url(#report_reversal-p9533b97d4c)" fill="none" stroke-dasharray="1.6,1.6" stroke-dashoffset="0" stroke="#c7cdd4" />
+   </g>
+   <g id="report_reversal-line2d_41">
+    <path d="M 323.988616 151.730263  L 377.357219 151.730263  L 377.357219 151.730263  " clip-path="url(#report_reversal-p9533b97d4c)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    <g clip-path="url(#report_reversal-p9533b97d4c)">
+     <use xlink:href="#report_reversal-ma156b5cbd5" x="377.357219" y="151.730263" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="report_reversal-line2d_42">
+    <path d="M 323.988616 151.730263  L 346.225534 142.0467  L 368.740413 132.485657  L 377.357219 128.890052  L 377.357219 128.890052  " clip-path="url(#report_reversal-p9533b97d4c)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    <g clip-path="url(#report_reversal-p9533b97d4c)">
+     <use xlink:href="#report_reversal-mef1c09dee8" x="377.357219" y="128.890052" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="report_reversal-patch_12">
+    <path d="M 320.074918 155.652308  L 320.074918 103.096907  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-patch_13">
+    <path d="M 320.074918 155.652308  L 434.63952 155.652308  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="report_reversal-axes_5">
+   <g id="report_reversal-patch_14">
+    <path d="M 61.915234 218.955214  L 291.044438 218.955214  L 291.044438 166.399813  L 61.915234 166.399813  L 61.915234 218.955214  z " fill="none" />
+   </g>
+   <g id="report_reversal-matplotlib.axis_9">
+    <g id="report_reversal-xtick_17">
+     <g id="report_reversal-line2d_43">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="61.915234" y="218.955214" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_18">
+     <g id="report_reversal-line2d_44">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="119.197535" y="218.955214" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_19">
+     <g id="report_reversal-line2d_45">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="176.479836" y="218.955214" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_20">
+     <g id="report_reversal-line2d_46">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="233.762137" y="218.955214" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_21">
+     <g id="report_reversal-line2d_47">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="291.044438" y="218.955214" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-matplotlib.axis_10">
+    <g id="report_reversal-ytick_13">
+     <g id="report_reversal-line2d_48">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="214.946751" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_17">
+      
+      <g transform="translate(45.772734 218.262102) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-2212" />
+       <use xlink:href="#report_reversal-LinLibertineO-31" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_14">
+     <g id="report_reversal-line2d_49">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="192.677513" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_18">
+      
+      <g transform="translate(50.997734 195.992865) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_15">
+     <g id="report_reversal-line2d_50">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="170.408275" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_19">
+      
+      <g transform="translate(50.997734 173.723627) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-text_20">
+     
+     <g transform="translate(11.351484 189.48699) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="report_reversal-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-6b" d="M 550 781  C 550 250 480 224 122 198  C 83 160 83 26 122 -13  C 333 -6 550 0 806 0  C 1030 0 1242 -6 1389 -13  C 1427 26 1427 160 1389 198  C 1126 224 1056 250 1056 781  L 1056 1331  C 1178 1331 1267 1318 1331 1299  C 1402 1254 1459 1197 1536 1094  L 2003 467  C 2189 211 2259 90 2272 19  C 2272 0 2278 -13 2298 -13  C 2426 -6 2566 0 2694 0  C 2893 0 3091 -6 3219 -13  C 3258 26 3258 160 3219 198  C 3002 224 2835 250 2669 467  L 1824 1530  C 1798 1555 1779 1587 1779 1619  C 1779 1645 1779 1658 1805 1683  L 2368 2266  C 2560 2470 2784 2522 3040 2547  C 3078 2586 3078 2720 3040 2758  C 2893 2752 2714 2746 2483 2746  C 2240 2746 2003 2752 1856 2758  C 1818 2720 1818 2586 1856 2547  C 2214 2522 2061 2291 2003 2221  C 1856 2035 1651 1818 1491 1696  C 1344 1587 1171 1510 1056 1498  L 1056 3731  C 1056 4147 1082 4403 1082 4403  C 1082 4448 1056 4467 998 4467  C 838 4403 358 4314 102 4294  C 90 4243 102 4141 141 4102  C 474 4083 550 4115 550 3578  L 550 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#report_reversal-LinLibertineO-42" />
+      <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(58.799988 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-63" transform="translate(104.499985 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-6b" transform="translate(147.299973 0)" />
+     </g>
+     
+     <g transform="translate(8.564062 200.739052) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="report_reversal-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#report_reversal-LinLibertineO-74" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(31.599991 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-3d" transform="translate(56.599976 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(111.59996 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-31" transform="translate(136.599945 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-2e" transform="translate(183.09993 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-35" transform="translate(205.099915 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-line2d_51">
+    <path d="M 61.915234 170.408275  L 65.495378 170.515508  L 69.075522 170.836173  L 72.655666 171.367181  L 76.23581 172.10342  L 79.815953 173.037799  L 84.291133 174.470523  L 88.766313 176.177096  L 93.241493 178.131852  L 98.611708 180.763524  L 103.981924 183.653098  L 111.142212 187.798296  L 124.567751 195.945089  L 132.623075 200.692101  L 138.888326 204.126189  L 144.258542 206.804968  L 148.733722 208.805944  L 153.208901 210.564333  L 157.684081 212.053687  L 161.264225 213.036268  L 164.844369 213.822782  L 168.424513 214.405656  L 172.004656 214.779276  L 175.5848 214.940044  L 179.164944 214.886411  L 182.745088 214.618895  L 186.325232 214.140072  L 189.905376 213.454552  L 193.485519 212.568938  L 197.065663 211.491758  L 201.540843 209.891867  L 206.016023 208.033055  L 210.491202 205.943283  L 215.861418 203.175159  L 222.12667 199.662966  L 230.181993 194.86028  L 246.292641 185.175233  L 252.557892 181.701046  L 257.928108 178.976775  L 262.403288 176.930784  L 266.878467 175.121639  L 271.353647 173.576551  L 274.933791 172.546361  L 278.513935 171.710044  L 282.094079 171.075656  L 285.674222 170.649306  L 289.254366 170.4351  L 291.044438 170.408275  L 291.044438 170.408275  " clip-path="url(#report_reversal-p0460acf59a)" fill="none" stroke-dasharray="1.92,1.92" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.2" />
+   </g>
+   <g id="report_reversal-line2d_52">
+    <path d="M 61.915234 192.677513  L 291.044438 192.677513  " clip-path="url(#report_reversal-p0460acf59a)" fill="none" stroke="#c7cdd4" stroke-width="0.6" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-line2d_53">
+    <path d="M 61.915234 204.327306  L 67.28545 201.416422  L 74.445738 197.252485  L 98.611708 182.875675  L 103.981924 180.047732  L 109.35214 177.493185  L 113.82732 175.613342  L 118.302499 173.99016  L 122.777679 172.648053  L 126.357823 171.790458  L 129.937967 171.134016  L 133.518111 170.685049  L 137.098254 170.447882  L 140.678398 170.424799  L 144.258542 170.616021  L 147.838686 171.019708  L 151.41883 171.631971  L 154.998973 172.446914  L 158.579117 173.456689  L 163.054297 174.977903  L 167.529477 176.765336  L 172.004656 178.792103  L 177.374872 181.496996  L 183.640124 184.954181  L 190.800411 189.177445  L 211.386238 201.486384  L 216.756454 204.392111  L 222.12667 207.044252  L 226.60185 209.019045  L 231.077029 210.748046  L 235.552209 212.20525  L 239.132353 213.160443  L 242.712497 213.918375  L 246.292641 214.471746  L 249.872784 214.815226  L 253.452928 214.945509  L 257.033072 214.861338  L 260.613216 214.563525  L 264.19336 214.054937  L 267.773503 213.340473  L 271.353647 212.427014  L 274.933791 211.323356  L 279.408971 209.692676  L 283.884151 207.806072  L 288.35933 205.69192  L 291.044438 204.327306  L 291.044438 204.327306  " clip-path="url(#report_reversal-p0460acf59a)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-line2d_54">
+    <path d="M 61.915234 203.814686  L 67.28545 201.031888  L 74.445738 197.051174  L 98.611708 183.30698  L 103.981924 180.603474  L 109.35214 178.161334  L 113.82732 176.364209  L 118.302499 174.812451  L 122.777679 173.5294  L 126.357823 172.709541  L 129.937967 172.081984  L 133.518111 171.652773  L 137.098254 171.426042  L 140.678398 171.403974  L 144.258542 171.586782  L 147.838686 171.972706  L 151.41883 172.558028  L 154.998973 173.337111  L 159.474153 174.571841  L 163.949333 176.078896  L 168.424513 177.835611  L 172.899692 179.815561  L 178.269908 182.444032  L 184.53516 185.786289  L 192.590483 190.367122  L 209.596166 200.129209  L 215.861418 203.42893  L 221.231634 206.008744  L 225.706814 207.940335  L 230.181993 209.642359  L 234.657173 211.089215  L 239.132353 212.259143  L 242.712497 212.983724  L 246.292641 213.512745  L 249.872784 213.841111  L 253.452928 213.965661  L 257.033072 213.885194  L 260.613216 213.600485  L 264.19336 213.114277  L 267.773503 212.431251  L 271.353647 211.557986  L 275.828827 210.211862  L 280.304007 208.602004  L 284.779186 206.752627  L 290.149402 204.256604  L 291.044438 203.814686  L 291.044438 203.814686  " clip-path="url(#report_reversal-p0460acf59a)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="report_reversal-patch_15">
+    <path d="M 61.915234 218.955214  L 61.915234 166.399813  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-patch_16">
+    <path d="M 61.915234 218.955214  L 291.044438 218.955214  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="report_reversal-axes_6">
+   <g id="report_reversal-patch_17">
+    <path d="M 320.074918 218.955214  L 434.63952 218.955214  L 434.63952 166.399813  L 320.074918 166.399813  L 320.074918 218.955214  z " fill="none" />
+   </g>
+   <g id="report_reversal-matplotlib.axis_11">
+    <g id="report_reversal-xtick_22">
+     <g id="report_reversal-line2d_55">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="323.988616" y="218.955214" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_23">
+     <g id="report_reversal-line2d_56">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="377.357219" y="218.955214" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_24">
+     <g id="report_reversal-line2d_57">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="430.725822" y="218.955214" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-matplotlib.axis_12">
+    <g id="report_reversal-ytick_16">
+     <g id="report_reversal-line2d_58">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="215.033169" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_21">
+      
+      <g transform="translate(309.109918 218.34852) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_17">
+     <g id="report_reversal-line2d_59">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="191.5009" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_22">
+      
+      <g transform="translate(309.109918 194.816251) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-36" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_18">
+     <g id="report_reversal-line2d_60">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="167.96863" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_23">
+      
+      <g transform="translate(304.739918 171.283982) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+       <use xlink:href="#report_reversal-LinLibertineO-32" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-line2d_61">
+    <path d="M 377.357219 218.955214  L 377.357219 166.399813  " clip-path="url(#report_reversal-p333f50054c)" fill="none" stroke-dasharray="1.6,1.6" stroke-dashoffset="0" stroke="#c7cdd4" />
+   </g>
+   <g id="report_reversal-line2d_62">
+    <path d="M 323.988616 215.033169  L 404.041521 215.033169  L 404.041521 215.033169  " clip-path="url(#report_reversal-p333f50054c)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    <g clip-path="url(#report_reversal-p333f50054c)">
+     <use xlink:href="#report_reversal-ma156b5cbd5" x="404.041521" y="215.033169" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="report_reversal-line2d_63">
+    <path d="M 323.988616 215.033169  L 346.225534 205.349606  L 368.740413 195.788562  L 391.533254 186.352876  L 404.041521 181.276594  L 404.041521 181.276594  " clip-path="url(#report_reversal-p333f50054c)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    <g clip-path="url(#report_reversal-p333f50054c)">
+     <use xlink:href="#report_reversal-mef1c09dee8" x="404.041521" y="181.276594" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="report_reversal-patch_18">
+    <path d="M 320.074918 218.955214  L 320.074918 166.399813  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-patch_19">
+    <path d="M 320.074918 218.955214  L 434.63952 218.955214  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="report_reversal-axes_7">
+   <g id="report_reversal-patch_20">
+    <path d="M 61.915234 282.258119  L 291.044438 282.258119  L 291.044438 229.702718  L 61.915234 229.702718  L 61.915234 282.258119  z " fill="none" />
+   </g>
+   <g id="report_reversal-matplotlib.axis_13">
+    <g id="report_reversal-xtick_25">
+     <g id="report_reversal-line2d_64">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="61.915234" y="282.258119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_24">
+      
+      <g transform="translate(54.220234 295.388822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+       <use xlink:href="#report_reversal-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_26">
+     <g id="report_reversal-line2d_65">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="119.197535" y="282.258119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_25">
+      
+      <g transform="translate(111.502535 295.388822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#report_reversal-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#report_reversal-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#report_reversal-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_27">
+     <g id="report_reversal-line2d_66">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="176.479836" y="282.258119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_26">
+      
+      <g transform="translate(168.784836 295.388822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#report_reversal-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#report_reversal-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_28">
+     <g id="report_reversal-line2d_67">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="233.762137" y="282.258119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_27">
+      
+      <g transform="translate(226.067137 295.388822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="report_reversal-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#report_reversal-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#report_reversal-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#report_reversal-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_29">
+     <g id="report_reversal-line2d_68">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="291.044438" y="282.258119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_28">
+      
+      <g transform="translate(283.349438 295.388822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+       <use xlink:href="#report_reversal-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-text_29">
+     
+     <g transform="translate(129.665422 308.941088) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="report_reversal-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#report_reversal-LinLibertineO-50" />
+      <use xlink:href="#report_reversal-LinLibertineO-6f" transform="translate(54.099991 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-73" transform="translate(104.499985 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-69" transform="translate(143.499969 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-74" transform="translate(170.59996 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-69" transform="translate(202.199951 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-6f" transform="translate(229.299942 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-6e" transform="translate(279.699936 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(333.899933 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-2f" transform="translate(358.899918 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(391.199905 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-77" transform="translate(416.19989 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(490.899872 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-76" transform="translate(536.599869 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(586.299866 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-6c" transform="translate(630.999863 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(657.399857 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-6e" transform="translate(702.099854 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-67" transform="translate(756.29985 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-74" transform="translate(806.299835 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-68" transform="translate(837.899826 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-matplotlib.axis_14">
+    <g id="report_reversal-ytick_19">
+     <g id="report_reversal-line2d_69">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="278.249657" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_30">
+      
+      <g transform="translate(45.772734 281.565008) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-2212" />
+       <use xlink:href="#report_reversal-LinLibertineO-31" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_20">
+     <g id="report_reversal-line2d_70">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="255.980419" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_31">
+      
+      <g transform="translate(50.997734 259.29577) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_21">
+     <g id="report_reversal-line2d_71">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="61.915234" y="233.711181" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_32">
+      
+      <g transform="translate(50.997734 237.026533) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-text_33">
+     
+     <g transform="translate(11.351484 252.789895) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#report_reversal-LinLibertineO-42" />
+      <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(58.799988 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-63" transform="translate(104.499985 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-6b" transform="translate(147.299973 0)" />
+     </g>
+     
+     <g transform="translate(12.160312 264.041958) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#report_reversal-LinLibertineO-74" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(31.599991 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-3d" transform="translate(56.599976 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(111.59996 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-30" transform="translate(136.599945 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-line2d_72">
+    <path d="M 61.915234 233.711181  L 65.495378 233.818413  L 69.075522 234.139078  L 72.655666 234.670087  L 76.23581 235.406326  L 79.815953 236.340704  L 84.291133 237.773428  L 88.766313 239.480002  L 93.241493 241.434757  L 98.611708 244.06643  L 103.981924 246.956004  L 111.142212 251.101201  L 124.567751 259.247995  L 132.623075 263.995007  L 138.888326 267.429095  L 144.258542 270.107874  L 148.733722 272.108849  L 153.208901 273.867238  L 157.684081 275.356593  L 161.264225 276.339173  L 164.844369 277.125688  L 168.424513 277.708562  L 172.004656 278.082182  L 175.5848 278.242949  L 179.164944 278.189317  L 182.745088 277.921801  L 186.325232 277.442977  L 189.905376 276.757457  L 193.485519 275.871843  L 197.065663 274.794664  L 201.540843 273.194772  L 206.016023 271.335961  L 210.491202 269.246188  L 215.861418 266.478065  L 222.12667 262.965872  L 230.181993 258.163186  L 246.292641 248.478139  L 252.557892 245.003952  L 257.928108 242.27968  L 262.403288 240.23369  L 266.878467 238.424545  L 271.353647 236.879456  L 274.933791 235.849266  L 278.513935 235.01295  L 282.094079 234.378562  L 285.674222 233.952212  L 289.254366 233.738005  L 291.044438 233.711181  L 291.044438 233.711181  " clip-path="url(#report_reversal-p0504767b73)" fill="none" stroke-dasharray="1.92,1.92" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.2" />
+   </g>
+   <g id="report_reversal-line2d_73">
+    <path d="M 61.915234 255.980419  L 291.044438 255.980419  " clip-path="url(#report_reversal-p0504767b73)" fill="none" stroke="#c7cdd4" stroke-width="0.6" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-line2d_74">
+    <path d="M 61.915234 233.711181  L 65.495378 233.818413  L 69.075522 234.139078  L 72.655666 234.670087  L 76.23581 235.406326  L 79.815953 236.340704  L 84.291133 237.773428  L 88.766313 239.480002  L 93.241493 241.434757  L 98.611708 244.06643  L 103.981924 246.956004  L 111.142212 251.101201  L 124.567751 259.247995  L 132.623075 263.995007  L 138.888326 267.429095  L 144.258542 270.107874  L 148.733722 272.108849  L 153.208901 273.867238  L 157.684081 275.356593  L 161.264225 276.339173  L 164.844369 277.125688  L 168.424513 277.708562  L 172.004656 278.082182  L 175.5848 278.242949  L 179.164944 278.189317  L 182.745088 277.921801  L 186.325232 277.442977  L 189.905376 276.757457  L 193.485519 275.871843  L 197.065663 274.794664  L 201.540843 273.194772  L 206.016023 271.335961  L 210.491202 269.246188  L 215.861418 266.478065  L 222.12667 262.965872  L 230.181993 258.163186  L 246.292641 248.478139  L 252.557892 245.003952  L 257.928108 242.27968  L 262.403288 240.23369  L 266.878467 238.424545  L 271.353647 236.879456  L 274.933791 235.849266  L 278.513935 235.01295  L 282.094079 234.378562  L 285.674222 233.952212  L 289.254366 233.738005  L 291.044438 233.711181  L 291.044438 233.711181  " clip-path="url(#report_reversal-p0504767b73)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-line2d_75">
+    <path d="M 61.915234 235.00804  L 65.495378 235.109028  L 69.075522 235.411019  L 72.655666 235.911104  L 76.23581 236.604468  L 79.815953 237.484432  L 84.291133 238.833721  L 88.766313 240.440911  L 93.241493 242.281831  L 98.611708 244.760246  L 103.981924 247.481545  L 111.142212 251.385345  L 137.098254 265.866729  L 142.46847 268.47365  L 147.838686 270.81013  L 152.313866 272.513918  L 156.789045 273.969028  L 161.264225 275.153572  L 164.844369 275.894283  L 168.424513 276.443213  L 172.004656 276.795075  L 175.5848 276.946481  L 179.164944 276.895972  L 182.745088 276.644034  L 186.325232 276.193095  L 189.905376 275.547497  L 193.485519 274.713457  L 197.960699 273.418314  L 202.435879 271.860889  L 206.911059 270.064607  L 212.281274 267.632048  L 217.65149 264.947266  L 223.916742 261.57402  L 233.762137 255.980419  L 245.397605 249.401767  L 251.662856 246.094108  L 257.033072 243.487188  L 262.403288 241.150708  L 266.878467 239.446919  L 271.353647 237.99181  L 275.828827 236.807266  L 279.408971 236.066555  L 282.989115 235.517625  L 286.569258 235.165762  L 290.149402 235.014357  L 291.044438 235.00804  L 291.044438 235.00804  " clip-path="url(#report_reversal-p0504767b73)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="report_reversal-patch_21">
+    <path d="M 61.915234 282.258119  L 61.915234 229.702718  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-patch_22">
+    <path d="M 61.915234 282.258119  L 291.044438 282.258119  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="report_reversal-axes_8">
+   <g id="report_reversal-patch_23">
+    <path d="M 320.074918 282.258119  L 434.63952 282.258119  L 434.63952 229.702718  L 320.074918 229.702718  L 320.074918 282.258119  z " fill="none" />
+   </g>
+   <g id="report_reversal-matplotlib.axis_15">
+    <g id="report_reversal-xtick_30">
+     <g id="report_reversal-line2d_76">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="323.988616" y="282.258119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_34">
+      
+      <g transform="translate(321.756116 295.388822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_31">
+     <g id="report_reversal-line2d_77">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="377.357219" y="282.258119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_35">
+      
+      <g transform="translate(375.124719 295.388822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-xtick_32">
+     <g id="report_reversal-line2d_78">
+      <g>
+       <use xlink:href="#report_reversal-m0a41bd01b7" x="430.725822" y="282.258119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_36">
+      
+      <g transform="translate(428.493322 295.388822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-36" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-text_37">
+     
+     <g transform="translate(349.983391 308.941088) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="report_reversal-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="report_reversal-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#report_reversal-LinLibertineO-45" />
+      <use xlink:href="#report_reversal-LinLibertineO-6c" transform="translate(55.699997 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(82.099991 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-70" transform="translate(127.799988 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-73" transform="translate(179.699982 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(218.699966 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-64" transform="translate(263.399963 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-20" transform="translate(313.999954 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-74" transform="translate(338.999939 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-69" transform="translate(370.59993 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-6d" transform="translate(397.699921 0)" />
+      <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(476.699905 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-matplotlib.axis_16">
+    <g id="report_reversal-ytick_22">
+     <g id="report_reversal-line2d_79">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="278.336075" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_38">
+      
+      <g transform="translate(309.109918 281.651426) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_23">
+     <g id="report_reversal-line2d_80">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="254.803805" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_39">
+      
+      <g transform="translate(309.109918 258.119157) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-36" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="report_reversal-ytick_24">
+     <g id="report_reversal-line2d_81">
+      <g>
+       <use xlink:href="#report_reversal-m102592e8d9" x="320.074918" y="231.271536" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="report_reversal-text_40">
+      
+      <g transform="translate(304.739918 234.586888) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#report_reversal-LinLibertineO-31" />
+       <use xlink:href="#report_reversal-LinLibertineO-32" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="report_reversal-line2d_82">
+    <path d="M 377.357219 282.258119  L 377.357219 229.702718  " clip-path="url(#report_reversal-p5e5f0bfa80)" fill="none" stroke-dasharray="1.6,1.6" stroke-dashoffset="0" stroke="#c7cdd4" />
+   </g>
+   <g id="report_reversal-line2d_83">
+    <path d="M 323.988616 278.336075  L 430.725822 278.336075  L 430.725822 278.336075  " clip-path="url(#report_reversal-p5e5f0bfa80)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    <g clip-path="url(#report_reversal-p5e5f0bfa80)">
+     <use xlink:href="#report_reversal-ma156b5cbd5" x="430.725822" y="278.336075" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="report_reversal-line2d_84">
+    <path d="M 323.988616 278.336075  L 346.225534 268.652511  L 368.740413 259.091468  L 391.533254 249.655782  L 414.604057 240.348104  L 430.725822 233.985762  L 430.725822 233.985762  " clip-path="url(#report_reversal-p5e5f0bfa80)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    <g clip-path="url(#report_reversal-p5e5f0bfa80)">
+     <use xlink:href="#report_reversal-mef1c09dee8" x="430.725822" y="233.985762" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="report_reversal-patch_24">
+    <path d="M 320.074918 282.258119  L 320.074918 229.702718  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-patch_25">
+    <path d="M 320.074918 282.258119  L 434.63952 282.258119  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="report_reversal-legend_1">
+   <g id="report_reversal-line2d_85">
+    <path d="M 125.817963 10.925  L 137.217963 10.925  L 148.617963 10.925  " fill="none" stroke-dasharray="1.92,1.92" stroke-dashoffset="0" stroke="#5c6670" stroke-width="1.2" />
+   </g>
+   <g id="report_reversal-text_41">
+    
+    <g transform="translate(154.317963 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="report_reversal-LinLibertineO-49" d="M 1222 781  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1498 4134 1190 4128 947 4128  C 730 4128 422 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 717 0 954 0  C 1178 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#report_reversal-LinLibertineO-49" />
+     <use xlink:href="#report_reversal-LinLibertineO-6e" transform="translate(29.699997 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-69" transform="translate(83.899994 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-74" transform="translate(110.999985 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-69" transform="translate(142.599976 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(169.699966 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6c" transform="translate(215.399963 0)" />
+    </g>
+   </g>
+   <g id="report_reversal-line2d_86">
+    <path d="M 189.638666 10.925  L 201.038666 10.925  L 212.438666 10.925  " fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="report_reversal-text_42">
+    
+    <g transform="translate(218.138666 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="report_reversal-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#report_reversal-LinLibertineO-43" />
+     <use xlink:href="#report_reversal-LinLibertineO-6c" transform="translate(64.599991 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(90.999985 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(135.699982 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6e" transform="translate(181.399979 0)" />
+    </g>
+   </g>
+   <g id="report_reversal-line2d_87">
+    <path d="M 252.871557 10.925  L 264.271557 10.925  L 275.671557 10.925  " fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="report_reversal-text_43">
+    
+    <g transform="translate(281.371557 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="report_reversal-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#report_reversal-LinLibertineO-44" />
+     <use xlink:href="#report_reversal-LinLibertineO-61" transform="translate(70.099991 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-6d" transform="translate(115.799988 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-70" transform="translate(194.799973 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-65" transform="translate(246.699966 0)" />
+     <use xlink:href="#report_reversal-LinLibertineO-64" transform="translate(291.399963 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="report_reversal-pd60c835d74">
+   <rect x="61.915234" y="39.794001" width="229.129204" height="52.555401" />
+  </clipPath>
+  <clipPath id="report_reversal-p984ae72112">
+   <rect x="320.074918" y="39.794001" width="114.564602" height="52.555401" />
+  </clipPath>
+  <clipPath id="report_reversal-p7721ae1b9c">
+   <rect x="61.915234" y="103.096907" width="229.129204" height="52.555401" />
+  </clipPath>
+  <clipPath id="report_reversal-p9533b97d4c">
+   <rect x="320.074918" y="103.096907" width="114.564602" height="52.555401" />
+  </clipPath>
+  <clipPath id="report_reversal-p0460acf59a">
+   <rect x="61.915234" y="166.399813" width="229.129204" height="52.555401" />
+  </clipPath>
+  <clipPath id="report_reversal-p333f50054c">
+   <rect x="320.074918" y="166.399813" width="114.564602" height="52.555401" />
+  </clipPath>
+  <clipPath id="report_reversal-p0504767b73">
+   <rect x="61.915234" y="229.702718" width="229.129204" height="52.555401" />
+  </clipPath>
+  <clipPath id="report_reversal-p5e5f0bfa80">
+   <rect x="320.074918" y="229.702718" width="114.564602" height="52.555401" />
+  </clipPath>
+ </defs>
+</svg>

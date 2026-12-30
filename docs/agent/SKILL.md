@@ -23,7 +23,7 @@ This dimensionless wave has the correct energy and a timing error. Replace the t
 
 ## Choose the next check
 
-Work through [sampling](../src/tutorial-phase.md), [the rounding floor](../src/tutorial-floor.md) and [operators](../src/tutorial-operators.md). Keep the five steps of each lesson together in one session. Each needs only WaterWaveTestSuite. The operator lesson assumes at least 54 BigFloat bits.
+Work through [sampling](../src/tutorial-phase.md), [the rounding floor](../src/tutorial-floor.md), [operators](../src/tutorial-operators.md) and [solver reports](../src/tutorial-solver-report.md). Keep the five steps of each lesson together in one session. The operator lesson assumes at least 54 BigFloat bits. The report lesson also needs WaterWaveBase and uses the default 256 BigFloat bits.
 
 Hold the grid and physical end time fixed for `check_order`. Inspect `data.used`, `data.floor` and `data.slopes`. Supply `types` to `check_precision` or `precision_types` to `check_solver`. Every spacing at one must decrease. Establish the precision before launching workers.
 

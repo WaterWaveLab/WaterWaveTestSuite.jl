@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.1.3
+
+- Add a fourth five-act worked tutorial (`tutorial-solver-report`, synchronized between the online documentation and the Typst manual) demonstrating complete solver verification reports with `check_solver`, declared capability gaps, conservation and time-reversal defect detection, precision-ladder rounding traps, two static vector illustrations (`report_matrix` and `report_precision_reversal`), and a synchronized 49-frame animation (`report_reversal`).
+
 ## 0.1.2
 
 - Add three new static SVG illustrations (`mode_samples`, `midpoint_components`, and `flux_parts`) and three synchronized animations (`phase_turn`, `midpoint_floor`, and `flux_recovery`) as looping GIFs for the online documentation paired with static multi-panel key-frame SVG montages in the Typst manual across all three tutorials (`tutorial-phase`, `tutorial-floor`, and `tutorial-operators`).

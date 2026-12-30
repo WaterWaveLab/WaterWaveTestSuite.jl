@@ -13,9 +13,9 @@
     "suits": "Use it for one low standing wave on deep water. It tests the timing and the energy of a solver. Over a flat bed the same two equations hold for every Fourier coefficient of a linear sea except the mean, each with its own unit of time ``1/\\omega(k)``, where ``\\omega(k)`` is its angular frequency.",
     "conserves": "The energy ``(q^2 + v^2)/2``. Two waves of equal energy can still differ in phase.",
     "solutions": "The wave released from ``q = 1`` with ``v = 0`` has ``q = \\cos(t)`` and ``v = -\\sin(t)``. For ``Z = q + iv`` every solution is ``Z(t) = Z(0)\\exp(-it)``.",
-    "source": "Both equations follow from the two conditions of linear theory at the surface. Poisson gave the first sound derivation for standing waves in 1818, see [Craik2004](@cite), pp. 6–7, Fig. 2, and a modern textbook treatment of linear standing waves appears in [Dean1991](@cite), pp. 86–87.",
+    "source": "Poisson derived the standing modes in 1818 (see [Craik2004](@cite), pp. 6–7). For standing waves and the travelling wave obtained by combining two of them, see [Dean1991](@cite), pp. 62–63, 66 and 86–87.",
     "use": "Call [`check_solution`](@ref) with the times, the solver and the exact wave `t -> [cis(-t)]`, in this order. The solver on the first page is `t -> [cis(-(1+2π)*t)]`.",
-    "covers": ["Mode", "Rest"]
+    "covers": ["Mode", "Rest", "Swell"]
   },
   {
     "key": "transport",
