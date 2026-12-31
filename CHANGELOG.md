@@ -2,6 +2,12 @@
 
 # Changelog
 
+## 0.1.4
+
+Collect Linux stable test coverage via `Pkg.test(coverage = true)` with Codecov
+upload in GitHub Actions and prepare untagged registration for Julia's `General`
+registry.
+
 ## 0.1.3
 
 - Add a fourth five-act worked tutorial (`tutorial-solver-report`, synchronized between the online documentation and the Typst manual) demonstrating complete solver verification reports with `check_solver`, declared capability gaps, conservation and time-reversal defect detection, precision-ladder rounding traps, two static vector illustrations (`report_matrix` and `report_precision_reversal`), and a synchronized 49-frame animation (`report_reversal`).
